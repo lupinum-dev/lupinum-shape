@@ -1,0 +1,64 @@
+{
+  "name": "@lupinum/shape-mcp",
+  "version": "0.1.0",
+  "description": "MCP server that lets an AI agent design logos from exact geometry.",
+  "keywords": [
+    "agent",
+    "design",
+    "logo",
+    "mcp",
+    "mcp-server",
+    "svg"
+  ],
+  "homepage": "https://shape.lupinum.com",
+  "bugs": {
+    "url": "https://github.com/lupinum-dev/lupinum-shape/issues"
+  },
+  "license": "MIT",
+  "author": "Lupinum OG <info@lupinum.com> (https://lupinum.com)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lupinum-dev/lupinum-shape.git",
+    "directory": "packages/shape-mcp"
+  },
+  "bin": {
+    "shape-mcp": "./dist/server.mjs"
+  },
+  "files": [
+    "dist",
+    "skills",
+    "CHANGELOG.md"
+  ],
+  "type": "module",
+  "exports": {
+    "./attached-protocol": {
+      "types": "./dist/attached/attachedProtocol.d.mts",
+      "import": "./dist/attached/attachedProtocol.mjs"
+    },
+    "./agent-docs": "./dist/agent/AGENTS.md"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "vp pack"
+  },
+  "dependencies": {
+    "@effect/platform-node": "catalog:",
+    "@lupinum/shape": "workspace:^",
+    "@modelcontextprotocol/sdk": "catalog:",
+    "@resvg/resvg-js": "catalog:",
+    "effect": "catalog:",
+    "fontkit": "3.1.1",
+    "wawoff2": "catalog:",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/fontkit": "^2.0.9",
+    "@types/ws": "^8.18.2",
+    "ws": "8.23.4"
+  },
+  "engines": {
+    "node": "^22.18.0 || ^24.0.0 || ^26.0.0"
+  }
+}
