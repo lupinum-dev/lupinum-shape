@@ -1,0 +1,51 @@
+{
+  "present": {
+    "look": "paper",
+    "client": "Pegel",
+    "language": "en",
+    "accent": "#c2571a",
+    "words": {
+      "cover": {
+        "text": "A mark for the stations and the software that see a flood coming."
+      },
+      "mark": {
+        "title": "P for Pegel",
+        "text": "The bowl of the P carries the scale that stands on every river gauge: three marks on a fixed post."
+      },
+      "construction": {
+        "title": "A post, a head, two gaps",
+        "text": "One post, one head with a round end, two equal gaps. The mark needs no more."
+      },
+      "colour": {
+        "title": "River green",
+        "text": "Dark and calm: the colour of deep river water, not the usual blue."
+      },
+      "lockup": {
+        "text": "The name is as tall as the head of the gauge. Both start on the same line and end on the same line."
+      },
+      "small": {
+        "text": "At 16 px each gap is still one pixel wide."
+      }
+    }
+  },
+  "mockups": {
+    "scenes": [
+      "cards",
+      "app",
+      "website",
+      "sign",
+      "van",
+      "report"
+    ],
+    "texts": {
+      "person": "Dr Jana Brandt",
+      "role": "Head of gauging",
+      "address": "12 Quayside, Riverton",
+      "phone": "+44 1632 960 123",
+      "web": "pegel.example",
+      "claim": "See the flood coming.",
+      "menu": "Stations, Software, Councils",
+      "report": "River network 2026"
+    }
+  }
+}

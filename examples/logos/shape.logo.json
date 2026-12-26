@@ -1,0 +1,15 @@
+{
+  "title": "Lupinum Shape",
+  "idea": "An S cut from a square and one circle: three bars, two gaps",
+  "unit": "u",
+  "let": {"u":6,"W":"13u","bar":"3u","gap":"2u","in":"5u"},
+  "shapes": {
+    "body": {"rect":["-W/2","-W/2","W","W"],"round":["W/2",0,"W/2",0],"label":"Square and circle"},
+    "upper": {"rect":["-W/2 + in","-W/2 + bar","W","gap"],"round":["gap/2",0,0,"gap/2"],"label":"Upper gap"},
+    "lower": {"copy":"upper","turn":180,"about":[0,0],"label":"Lower gap"}
+  },
+  "mark": [
+    {"id":"s","area":"body - upper - lower"}
+  ],
+  "word": {"text":"Lupinum Shape","font":"Inter","weight":600,"tracking":-20,"height":"4.4u","gap":"4u"}
+}

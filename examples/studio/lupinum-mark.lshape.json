@@ -1,0 +1,847 @@
+{
+  "exportSettings": {
+    "includeConstruction": false,
+    "includeSource": false,
+    "padding": 0,
+    "precision": 3
+  },
+  "sketch": {
+    "parameters": [
+      {
+        "name": "corner_11",
+        "expression": "11"
+      },
+      {
+        "name": "corner",
+        "expression": "5"
+      }
+    ],
+    "points": [
+      {
+        "id": "p2",
+        "corner": {
+          "radius": 5,
+          "expression": "corner"
+        },
+        "x": 24,
+        "y": -0.3364541778731275
+      },
+      {
+        "id": "p3",
+        "corner": {
+          "radius": 5,
+          "expression": "corner"
+        },
+        "x": 60,
+        "y": -0.3364541778731275
+      },
+      {
+        "id": "p6",
+        "corner": {
+          "radius": 15,
+          "expression": "corner + gap"
+        },
+        "x": 60,
+        "y": 73.66354582181721
+      },
+      {
+        "id": "p9",
+        "corner": {
+          "radius": 5,
+          "expression": "corner"
+        },
+        "x": 90,
+        "y": 73.66354582181721
+      },
+      {
+        "id": "p12",
+        "corner": {
+          "radius": 5,
+          "expression": "corner"
+        },
+        "x": 90,
+        "y": 109.66354582182396
+      },
+      {
+        "id": "p15",
+        "corner": {
+          "radius": 8
+        },
+        "x": 48,
+        "y": 109.66354582182396
+      },
+      {
+        "id": "p18",
+        "corner": {
+          "radius": 21,
+          "expression": "corner_11 + gap"
+        },
+        "x": 48,
+        "y": 69.66354582182657
+      },
+      {
+        "id": "p21",
+        "corner": {
+          "radius": 2
+        },
+        "x": 24,
+        "y": 69.66354582182657
+      },
+      {
+        "id": "p26",
+        "corner": {
+          "radius": 5,
+          "expression": "corner"
+        },
+        "x": 70,
+        "y": 27.66354582183225
+      },
+      {
+        "id": "p27",
+        "corner": {
+          "radius": 42
+        },
+        "x": 136,
+        "y": 27.66354582183225
+      },
+      {
+        "id": "p30",
+        "corner": {
+          "radius": 5,
+          "expression": "corner"
+        },
+        "x": 136,
+        "y": 109.66354582182396
+      },
+      {
+        "id": "p33",
+        "corner": {
+          "radius": 5,
+          "expression": "corner"
+        },
+        "x": 100,
+        "y": 109.66354582182396
+      },
+      {
+        "id": "p36",
+        "corner": {
+          "radius": 15,
+          "expression": "corner + gap"
+        },
+        "x": 100,
+        "y": 63.66354582182057
+      },
+      {
+        "id": "p39",
+        "corner": {
+          "radius": 5,
+          "expression": "corner"
+        },
+        "x": 70,
+        "y": 63.66354582182057
+      },
+      {
+        "id": "p43",
+        "corner": {
+          "radius": 11,
+          "expression": "corner_11"
+        },
+        "x": -1.766510873016556e-15,
+        "y": 79.66354582181678
+      },
+      {
+        "id": "p44",
+        "corner": {
+          "radius": 11,
+          "expression": "corner_11"
+        },
+        "x": 38,
+        "y": 79.66354582181678
+      },
+      {
+        "id": "p45",
+        "corner": {
+          "radius": 11,
+          "expression": "corner_11"
+        },
+        "x": 38,
+        "y": 109.66354582182396
+      },
+      {
+        "id": "p46",
+        "corner": {
+          "radius": 11,
+          "expression": "corner_11"
+        },
+        "x": -1.766510873016556e-15,
+        "y": 109.66354582182396
+      }
+    ],
+    "constraints": [
+      {
+        "id": "c4",
+        "targets": [
+          {
+            "kind": "entity",
+            "entityId": "e1"
+          }
+        ],
+        "type": "horizontal"
+      },
+      {
+        "id": "c7",
+        "targets": [
+          {
+            "kind": "entity",
+            "entityId": "e5"
+          }
+        ],
+        "type": "vertical"
+      },
+      {
+        "id": "c10",
+        "targets": [
+          {
+            "kind": "entity",
+            "entityId": "e8"
+          }
+        ],
+        "type": "horizontal"
+      },
+      {
+        "id": "c13",
+        "targets": [
+          {
+            "kind": "entity",
+            "entityId": "e11"
+          }
+        ],
+        "type": "vertical"
+      },
+      {
+        "id": "c16",
+        "targets": [
+          {
+            "kind": "entity",
+            "entityId": "e14"
+          }
+        ],
+        "type": "horizontal"
+      },
+      {
+        "id": "c19",
+        "targets": [
+          {
+            "kind": "entity",
+            "entityId": "e17"
+          }
+        ],
+        "type": "vertical"
+      },
+      {
+        "id": "c22",
+        "targets": [
+          {
+            "kind": "entity",
+            "entityId": "e20"
+          }
+        ],
+        "type": "horizontal"
+      },
+      {
+        "id": "c24",
+        "targets": [
+          {
+            "kind": "entity",
+            "entityId": "e23"
+          }
+        ],
+        "type": "vertical"
+      },
+      {
+        "id": "c28",
+        "targets": [
+          {
+            "kind": "entity",
+            "entityId": "e25"
+          }
+        ],
+        "type": "horizontal"
+      },
+      {
+        "id": "c31",
+        "targets": [
+          {
+            "kind": "entity",
+            "entityId": "e29"
+          }
+        ],
+        "type": "vertical"
+      },
+      {
+        "id": "c34",
+        "targets": [
+          {
+            "kind": "entity",
+            "entityId": "e32"
+          }
+        ],
+        "type": "horizontal"
+      },
+      {
+        "id": "c37",
+        "targets": [
+          {
+            "kind": "entity",
+            "entityId": "e35"
+          }
+        ],
+        "type": "vertical"
+      },
+      {
+        "id": "c40",
+        "targets": [
+          {
+            "kind": "entity",
+            "entityId": "e38"
+          }
+        ],
+        "type": "horizontal"
+      },
+      {
+        "id": "c42",
+        "targets": [
+          {
+            "kind": "entity",
+            "entityId": "e41"
+          }
+        ],
+        "type": "vertical"
+      },
+      {
+        "id": "c51",
+        "targets": [
+          {
+            "kind": "entity",
+            "entityId": "e47"
+          }
+        ],
+        "type": "horizontal"
+      },
+      {
+        "id": "c52",
+        "targets": [
+          {
+            "kind": "entity",
+            "entityId": "e48"
+          }
+        ],
+        "type": "vertical"
+      },
+      {
+        "id": "c53",
+        "targets": [
+          {
+            "kind": "entity",
+            "entityId": "e49"
+          }
+        ],
+        "type": "horizontal"
+      },
+      {
+        "id": "c54",
+        "targets": [
+          {
+            "kind": "entity",
+            "entityId": "e50"
+          }
+        ],
+        "type": "vertical"
+      },
+      {
+        "id": "c58",
+        "mode": "driving",
+        "targets": [
+          {
+            "kind": "point",
+            "pointId": "p21"
+          },
+          {
+            "kind": "point",
+            "pointId": "p3"
+          }
+        ],
+        "type": "horizontalDistance",
+        "value": 36
+      },
+      {
+        "id": "c60",
+        "mode": "driving",
+        "targets": [
+          {
+            "kind": "point",
+            "pointId": "p33"
+          },
+          {
+            "kind": "point",
+            "pointId": "p27"
+          }
+        ],
+        "type": "horizontalDistance",
+        "value": 36
+      },
+      {
+        "id": "c62",
+        "mode": "driving",
+        "targets": [
+          {
+            "kind": "point",
+            "pointId": "p46"
+          },
+          {
+            "kind": "point",
+            "pointId": "p44"
+          }
+        ],
+        "type": "horizontalDistance",
+        "value": 38
+      },
+      {
+        "id": "c64",
+        "mode": "driving",
+        "targets": [
+          {
+            "kind": "point",
+            "pointId": "p39"
+          },
+          {
+            "kind": "point",
+            "pointId": "p27"
+          }
+        ],
+        "type": "horizontalDistance",
+        "value": 66
+      },
+      {
+        "id": "c66",
+        "mode": "driving",
+        "targets": [
+          {
+            "kind": "point",
+            "pointId": "p3"
+          },
+          {
+            "kind": "point",
+            "pointId": "p39"
+          }
+        ],
+        "type": "horizontalDistance",
+        "value": 10
+      },
+      {
+        "id": "c68",
+        "mode": "driving",
+        "targets": [
+          {
+            "kind": "point",
+            "pointId": "p9"
+          },
+          {
+            "kind": "point",
+            "pointId": "p33"
+          }
+        ],
+        "type": "horizontalDistance",
+        "value": 10
+      },
+      {
+        "id": "c70",
+        "mode": "driving",
+        "targets": [
+          {
+            "kind": "point",
+            "pointId": "p44"
+          },
+          {
+            "kind": "point",
+            "pointId": "p15"
+          }
+        ],
+        "type": "horizontalDistance",
+        "value": 10
+      },
+      {
+        "id": "c72",
+        "mode": "driving",
+        "targets": [
+          {
+            "kind": "point",
+            "pointId": "p21"
+          },
+          {
+            "kind": "point",
+            "pointId": "p44"
+          }
+        ],
+        "type": "horizontalDistance",
+        "value": 14
+      },
+      {
+        "id": "c74",
+        "mode": "driving",
+        "targets": [
+          {
+            "kind": "point",
+            "pointId": "p43"
+          },
+          {
+            "kind": "point",
+            "pointId": "p45"
+          }
+        ],
+        "type": "verticalDistance",
+        "value": 30
+      },
+      {
+        "id": "c76",
+        "mode": "driving",
+        "targets": [
+          {
+            "kind": "point",
+            "pointId": "p6"
+          },
+          {
+            "kind": "point",
+            "pointId": "p45"
+          }
+        ],
+        "type": "verticalDistance",
+        "value": 36
+      },
+      {
+        "id": "c78",
+        "mode": "driving",
+        "targets": [
+          {
+            "kind": "point",
+            "pointId": "p26"
+          },
+          {
+            "kind": "point",
+            "pointId": "p36"
+          }
+        ],
+        "type": "verticalDistance",
+        "value": 36
+      },
+      {
+        "id": "c80",
+        "mode": "driving",
+        "targets": [
+          {
+            "kind": "point",
+            "pointId": "p2"
+          },
+          {
+            "kind": "point",
+            "pointId": "p18"
+          }
+        ],
+        "type": "verticalDistance",
+        "value": 70
+      },
+      {
+        "id": "c82",
+        "mode": "driving",
+        "targets": [
+          {
+            "kind": "point",
+            "pointId": "p26"
+          },
+          {
+            "kind": "point",
+            "pointId": "p45"
+          }
+        ],
+        "type": "verticalDistance",
+        "value": 82
+      },
+      {
+        "id": "c84",
+        "mode": "driving",
+        "targets": [
+          {
+            "kind": "point",
+            "pointId": "p18"
+          },
+          {
+            "kind": "point",
+            "pointId": "p43"
+          }
+        ],
+        "type": "verticalDistance",
+        "value": 10
+      },
+      {
+        "id": "c86",
+        "mode": "driving",
+        "targets": [
+          {
+            "kind": "point",
+            "pointId": "p43"
+          },
+          {
+            "kind": "point",
+            "pointId": "p12"
+          }
+        ],
+        "type": "verticalDistance",
+        "value": 30
+      },
+      {
+        "id": "c88",
+        "mode": "driving",
+        "targets": [
+          {
+            "kind": "point",
+            "pointId": "p43"
+          },
+          {
+            "kind": "point",
+            "pointId": "p30"
+          }
+        ],
+        "type": "verticalDistance",
+        "value": 30
+      }
+    ],
+    "dimensions": [
+      {
+        "id": "d59",
+        "constraintId": "c58",
+        "name": "module"
+      },
+      {
+        "id": "d61",
+        "constraintId": "c60",
+        "expression": "module"
+      },
+      {
+        "id": "d63",
+        "constraintId": "c62"
+      },
+      {
+        "id": "d65",
+        "constraintId": "c64"
+      },
+      {
+        "id": "d67",
+        "constraintId": "c66",
+        "name": "gap"
+      },
+      {
+        "id": "d69",
+        "constraintId": "c68",
+        "expression": "gap"
+      },
+      {
+        "id": "d71",
+        "constraintId": "c70",
+        "expression": "gap"
+      },
+      {
+        "id": "d73",
+        "constraintId": "c72"
+      },
+      {
+        "id": "d75",
+        "constraintId": "c74"
+      },
+      {
+        "id": "d77",
+        "constraintId": "c76"
+      },
+      {
+        "id": "d79",
+        "constraintId": "c78",
+        "expression": "module"
+      },
+      {
+        "id": "d81",
+        "constraintId": "c80"
+      },
+      {
+        "id": "d83",
+        "constraintId": "c82"
+      },
+      {
+        "id": "d85",
+        "constraintId": "c84",
+        "expression": "gap"
+      },
+      {
+        "id": "d87",
+        "constraintId": "c86",
+        "expression": "d75"
+      },
+      {
+        "id": "d89",
+        "constraintId": "c88",
+        "expression": "d75"
+      }
+    ],
+    "entities": [
+      {
+        "id": "e1",
+        "construction": false,
+        "kind": "line",
+        "startPointId": "p2",
+        "endPointId": "p3"
+      },
+      {
+        "id": "e5",
+        "construction": false,
+        "kind": "line",
+        "startPointId": "p3",
+        "endPointId": "p6"
+      },
+      {
+        "id": "e8",
+        "construction": false,
+        "kind": "line",
+        "startPointId": "p6",
+        "endPointId": "p9"
+      },
+      {
+        "id": "e11",
+        "construction": false,
+        "kind": "line",
+        "startPointId": "p9",
+        "endPointId": "p12"
+      },
+      {
+        "id": "e14",
+        "construction": false,
+        "kind": "line",
+        "startPointId": "p12",
+        "endPointId": "p15"
+      },
+      {
+        "id": "e17",
+        "construction": false,
+        "kind": "line",
+        "startPointId": "p15",
+        "endPointId": "p18"
+      },
+      {
+        "id": "e20",
+        "construction": false,
+        "kind": "line",
+        "startPointId": "p18",
+        "endPointId": "p21"
+      },
+      {
+        "id": "e23",
+        "construction": false,
+        "kind": "line",
+        "startPointId": "p21",
+        "endPointId": "p2"
+      },
+      {
+        "id": "e25",
+        "construction": false,
+        "kind": "line",
+        "startPointId": "p26",
+        "endPointId": "p27"
+      },
+      {
+        "id": "e29",
+        "construction": false,
+        "kind": "line",
+        "startPointId": "p27",
+        "endPointId": "p30"
+      },
+      {
+        "id": "e32",
+        "construction": false,
+        "kind": "line",
+        "startPointId": "p30",
+        "endPointId": "p33"
+      },
+      {
+        "id": "e35",
+        "construction": false,
+        "kind": "line",
+        "startPointId": "p33",
+        "endPointId": "p36"
+      },
+      {
+        "id": "e38",
+        "construction": false,
+        "kind": "line",
+        "startPointId": "p36",
+        "endPointId": "p39"
+      },
+      {
+        "id": "e41",
+        "construction": false,
+        "kind": "line",
+        "startPointId": "p39",
+        "endPointId": "p26"
+      },
+      {
+        "id": "e47",
+        "construction": false,
+        "kind": "line",
+        "startPointId": "p43",
+        "endPointId": "p44"
+      },
+      {
+        "id": "e48",
+        "construction": false,
+        "kind": "line",
+        "startPointId": "p44",
+        "endPointId": "p45"
+      },
+      {
+        "id": "e49",
+        "construction": false,
+        "kind": "line",
+        "startPointId": "p45",
+        "endPointId": "p46"
+      },
+      {
+        "id": "e50",
+        "construction": false,
+        "kind": "line",
+        "startPointId": "p46",
+        "endPointId": "p43"
+      }
+    ],
+    "regions": [
+      {
+        "fill": "currentColor",
+        "fillRule": "evenodd",
+        "holeSeedEntityIds": [],
+        "id": "r55",
+        "outerSeedEntityId": "e1"
+      },
+      {
+        "fill": "currentColor",
+        "fillRule": "evenodd",
+        "holeSeedEntityIds": [],
+        "id": "r56",
+        "outerSeedEntityId": "e25"
+      },
+      {
+        "fill": "currentColor",
+        "fillRule": "evenodd",
+        "holeSeedEntityIds": [],
+        "id": "r57",
+        "outerSeedEntityId": "e47"
+      }
+    ]
+  },
+  "title": "Lupinum mark",
+  "version": 6
+}

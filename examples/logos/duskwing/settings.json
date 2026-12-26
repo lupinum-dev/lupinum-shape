@@ -1,0 +1,48 @@
+{
+  "present": {
+    "look": "ink",
+    "client": "Duskwing",
+    "language": "en",
+    "words": {
+      "cover": {
+        "text": "Street lights that leave the night to its animals."
+      },
+      "mark": {
+        "title": "Light down, wings out",
+        "text": "The lamp shines only where people walk. What stays dark on both sides belongs to the moth."
+      },
+      "construction": {
+        "title": "One circle around the lamp",
+        "text": "The edge of the wings is a circle around the lamp. The cone cuts both wings apart."
+      },
+      "colour": {
+        "title": "Night and lamp light",
+        "text": "Warm light for the lamp only: moths see less of it than of cold white light."
+      },
+      "small": {
+        "text": "Use the mark from 20 px: below that the gaps are thinner than one pixel."
+      }
+    },
+    "font": "Barlow Condensed"
+  },
+  "mockups": {
+    "scenes": [
+      "sign",
+      "poster",
+      "website",
+      "cards",
+      "report",
+      "app"
+    ],
+    "texts": {
+      "person": "Sam Okoro",
+      "role": "Lighting design",
+      "address": "30 Station Road, Hillcrest",
+      "phone": "+44 1632 960 789",
+      "web": "duskwing.example",
+      "claim": "Light where you walk.",
+      "menu": "Lamps, Towns, Research",
+      "report": "Moths and light 2026"
+    }
+  }
+}

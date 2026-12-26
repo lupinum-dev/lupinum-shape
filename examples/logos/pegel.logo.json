@@ -1,0 +1,17 @@
+{
+  "title": "Pegel",
+  "idea": "A P whose bowl carries the scale of a river gauge: three marks on a fixed post",
+  "unit": "u",
+  "let": {"u":10,"t":"2u","gap":"1u","s":"3u","W":"10u","H":"14u","bowl":"3*t + 2*gap"},
+  "colors": {"River green":"#123f3a"},
+  "shapes": {
+    "post": {"rect":["-W/2","-H/2","s","H"],"label":"Post"},
+    "head": {"rect":["-W/2","-H/2","W","bowl"],"round":[0,"bowl/2","bowl/2",0],"label":"Gauge head"},
+    "gap1": {"rect":["-W/2 + s","-H/2 + t","W","gap"],"label":"Scale"},
+    "gap2": {"rect":["-W/2 + s","-H/2 + 2*t + gap","W","gap"]}
+  },
+  "mark": [
+    {"id":"p","area":"post + head - gap1 - gap2","fill":"River green"}
+  ],
+  "word": {"text":"Pegel","font":"Inter","weight":700,"tracking":-12,"height":"bowl","gap":"3.5u","place":"right","align":"top","fill":"River green"}
+}

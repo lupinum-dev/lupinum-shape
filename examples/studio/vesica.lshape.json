@@ -1,0 +1,563 @@
+{
+  "presentation": {
+    "decks": [
+      {
+        "id": "deck-1",
+        "name": "Paper starter",
+        "unit": {
+          "of": "b",
+          "measure": "radius",
+          "symbol": "u"
+        },
+        "palette": {
+          "paper": "#f6f3ec",
+          "ink": "#1c1b19",
+          "accent": "#b2442c",
+          "muted": "#8a857b",
+          "line": "#d8d2c6"
+        },
+        "styles": {
+          "display": {
+            "family": "EB Garamond",
+            "size": 128,
+            "weight": 400,
+            "tracking": -20,
+            "leading": 1.02
+          },
+          "title": {
+            "family": "EB Garamond",
+            "size": 64,
+            "weight": 400,
+            "tracking": -10,
+            "leading": 1.08
+          },
+          "lead": {
+            "family": "EB Garamond",
+            "size": 32,
+            "weight": 400,
+            "italic": true,
+            "leading": 1.3
+          },
+          "body": {
+            "family": "Inter",
+            "size": 21,
+            "weight": 400,
+            "leading": 1.5,
+            "paint": "ink"
+          },
+          "label": {
+            "family": "Inter",
+            "size": 14,
+            "weight": 600,
+            "tracking": 90,
+            "paint": "muted",
+            "upper": true
+          },
+          "caption": {
+            "family": "Inter",
+            "size": 15,
+            "weight": 400,
+            "leading": 1.4,
+            "paint": "muted"
+          },
+          "measure": {
+            "family": "IBM Plex Mono",
+            "size": 17,
+            "weight": 500,
+            "paint": "accent"
+          },
+          "numeral": {
+            "family": "EB Garamond",
+            "size": 220,
+            "weight": 400,
+            "tracking": -30,
+            "paint": "accent"
+          }
+        },
+        "background": "paper",
+        "slides": [
+          {
+            "id": "cover",
+            "name": "Cover",
+            "elements": [
+              {
+                "tool": "mark",
+                "id": "m",
+                "frame": {
+                  "x": 1000,
+                  "y": 160,
+                  "w": 760,
+                  "h": 760
+                }
+              },
+              {
+                "tool": "text",
+                "x": 120,
+                "y": 420,
+                "text": "Construction study",
+                "font": {
+                  "style": "label"
+                }
+              },
+              {
+                "tool": "text",
+                "x": 120,
+                "y": 540,
+                "text": "{title}",
+                "font": {
+                  "style": "display"
+                }
+              },
+              {
+                "tool": "text",
+                "x": 120,
+                "y": 640,
+                "text": "Built from {count:circles|word} circles.",
+                "font": {
+                  "style": "lead"
+                }
+              },
+              {
+                "tool": "rule",
+                "x1": 120,
+                "y1": 960,
+                "x2": 1800,
+                "y2": 960,
+                "line": {
+                  "paint": "line",
+                  "width": 1
+                }
+              },
+              {
+                "tool": "text",
+                "x": 120,
+                "y": 1000,
+                "text": "{width} × {height} {unit}",
+                "font": {
+                  "style": "caption"
+                }
+              }
+            ]
+          },
+          {
+            "id": "construction",
+            "name": "Construction",
+            "elements": [
+              {
+                "tool": "text",
+                "x": 120,
+                "y": 132,
+                "text": "Construction",
+                "font": {
+                  "style": "label"
+                }
+              },
+              {
+                "tool": "text",
+                "x": 120,
+                "y": 214,
+                "text": "{count:circles|Word} circles",
+                "font": {
+                  "style": "title"
+                }
+              },
+              {
+                "tool": "text",
+                "x": 120,
+                "y": 300,
+                "text": "Every curve of the mark\nis an arc of one of them.",
+                "font": {
+                  "style": "body"
+                }
+              },
+              {
+                "tool": "mark",
+                "id": "m",
+                "frame": {
+                  "x": 760,
+                  "y": 120,
+                  "w": 1040,
+                  "h": 840
+                },
+                "view": {
+                  "x": -90,
+                  "y": -60,
+                  "w": 180,
+                  "h": 120
+                },
+                "pad": 40,
+                "opacity": 0.18
+              },
+              {
+                "tool": "shapes",
+                "on": "m",
+                "whole": true,
+                "line": {
+                  "paint": "ink",
+                  "width": 1.25
+                },
+                "centers": {
+                  "size": 3,
+                  "paint": "accent"
+                }
+              },
+              {
+                "tool": "edges",
+                "on": "m",
+                "line": {
+                  "paint": "ink",
+                  "width": 2.5
+                }
+              }
+            ]
+          },
+          {
+            "id": "outline",
+            "name": "Outline",
+            "elements": [
+              {
+                "tool": "text",
+                "x": 120,
+                "y": 132,
+                "text": "Outline",
+                "font": {
+                  "style": "label"
+                }
+              },
+              {
+                "tool": "text",
+                "x": 120,
+                "y": 214,
+                "text": "Edge by edge",
+                "font": {
+                  "style": "title"
+                }
+              },
+              {
+                "tool": "text",
+                "x": 120,
+                "y": 300,
+                "text": "Each edge is cut from a circle\nor a line. A dot marks where\nthe outline runs on smoothly,\na ring where it turns a corner.",
+                "font": {
+                  "style": "body"
+                }
+              },
+              {
+                "tool": "mark",
+                "id": "m",
+                "frame": {
+                  "x": 760,
+                  "y": 120,
+                  "w": 1040,
+                  "h": 840
+                },
+                "pad": 40,
+                "fill": false
+              },
+              {
+                "tool": "edges",
+                "on": "m",
+                "line": {
+                  "paint": "ink",
+                  "width": 3
+                },
+                "joins": {
+                  "size": 7,
+                  "paint": "accent"
+                }
+              }
+            ]
+          },
+          {
+            "id": "colour",
+            "name": "Colour",
+            "elements": [
+              {
+                "tool": "text",
+                "x": 120,
+                "y": 132,
+                "text": "Colour",
+                "font": {
+                  "style": "label"
+                }
+              },
+              {
+                "tool": "text",
+                "x": 120,
+                "y": 214,
+                "text": "One colour",
+                "font": {
+                  "style": "title"
+                }
+              },
+              {
+                "tool": "swatch",
+                "x": 120,
+                "y": 300,
+                "w": 200,
+                "h": 200,
+                "paint": "ink",
+                "radius": 6,
+                "text": "Ink · {hex}\nTakes the colour it is placed in",
+                "gap": 36,
+                "font": {
+                  "style": "caption"
+                },
+                "line": {
+                  "paint": "line",
+                  "width": 1
+                }
+              },
+              {
+                "tool": "box",
+                "x": 120,
+                "y": 620,
+                "w": 820,
+                "h": 340,
+                "paint": "paper",
+                "line": {
+                  "paint": "line",
+                  "width": 1
+                }
+              },
+              {
+                "tool": "mark",
+                "id": "m",
+                "frame": {
+                  "x": 120,
+                  "y": 620,
+                  "w": 820,
+                  "h": 340
+                },
+                "pad": 60
+              },
+              {
+                "tool": "box",
+                "x": 980,
+                "y": 620,
+                "w": 820,
+                "h": 340,
+                "paint": "ink"
+              },
+              {
+                "tool": "mark",
+                "id": "m2",
+                "frame": {
+                  "x": 980,
+                  "y": 620,
+                  "w": 820,
+                  "h": 340
+                },
+                "pad": 60,
+                "paint": "paper"
+              }
+            ]
+          },
+          {
+            "id": "small",
+            "name": "Small and clear",
+            "elements": [
+              {
+                "tool": "text",
+                "x": 120,
+                "y": 132,
+                "text": "In use",
+                "font": {
+                  "style": "label"
+                }
+              },
+              {
+                "tool": "text",
+                "x": 120,
+                "y": 214,
+                "text": "Clear space and small sizes",
+                "font": {
+                  "style": "title"
+                }
+              },
+              {
+                "tool": "mark",
+                "id": "m",
+                "frame": {
+                  "x": 120,
+                  "y": 330,
+                  "w": 640,
+                  "h": 540
+                },
+                "view": {
+                  "x": -59.99999960670961,
+                  "y": -81.961524,
+                  "w": 119.99999921341922,
+                  "h": 163.923048
+                }
+              },
+              {
+                "tool": "zone",
+                "on": "m",
+                "by": 0.5,
+                "hatch": true,
+                "line": {
+                  "paint": "accent",
+                  "width": 1
+                }
+              },
+              {
+                "tool": "text",
+                "x": 120,
+                "y": 930,
+                "text": "Keep 0.5 {unit} free on every side.",
+                "font": {
+                  "style": "caption"
+                }
+              },
+              {
+                "tool": "mark",
+                "id": "s0",
+                "frame": {
+                  "x": 1040,
+                  "y": 632,
+                  "w": 128,
+                  "h": 128
+                }
+              },
+              {
+                "tool": "text",
+                "x": 1040,
+                "y": 800,
+                "text": "128 px",
+                "font": {
+                  "style": "caption"
+                }
+              },
+              {
+                "tool": "mark",
+                "id": "s1",
+                "frame": {
+                  "x": 1240,
+                  "y": 696,
+                  "w": 64,
+                  "h": 64
+                }
+              },
+              {
+                "tool": "text",
+                "x": 1240,
+                "y": 800,
+                "text": "64 px",
+                "font": {
+                  "style": "caption"
+                }
+              },
+              {
+                "tool": "mark",
+                "id": "s2",
+                "frame": {
+                  "x": 1376,
+                  "y": 728,
+                  "w": 32,
+                  "h": 32
+                }
+              },
+              {
+                "tool": "text",
+                "x": 1376,
+                "y": 800,
+                "text": "32 px",
+                "font": {
+                  "style": "caption"
+                }
+              },
+              {
+                "tool": "mark",
+                "id": "s3",
+                "frame": {
+                  "x": 1480,
+                  "y": 744,
+                  "w": 16,
+                  "h": 16
+                }
+              },
+              {
+                "tool": "text",
+                "x": 1480,
+                "y": 800,
+                "text": "16 px",
+                "font": {
+                  "style": "caption"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "exportSettings": {
+    "includeConstruction": false,
+    "includeSource": false,
+    "padding": 0,
+    "precision": 3
+  },
+  "sketch": {
+    "points": [
+      {
+        "id": "a:0:center",
+        "x": -30,
+        "y": 0
+      },
+      {
+        "id": "b:1:center",
+        "x": 30,
+        "y": 0
+      }
+    ],
+    "constraints": [],
+    "dimensions": [],
+    "entities": [
+      {
+        "id": "a",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "label": "left circle",
+        "kind": "circle",
+        "centerPointId": "a:0:center",
+        "radius": 60
+      },
+      {
+        "id": "b",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "label": "right circle",
+        "kind": "circle",
+        "centerPointId": "b:1:center",
+        "radius": 60
+      }
+    ],
+    "regions": [
+      {
+        "area": {
+          "inside": [
+            {
+              "entityId": "a"
+            },
+            {
+              "entityId": "b"
+            }
+          ],
+          "outside": []
+        },
+        "fill": "currentColor",
+        "fillRule": "nonzero",
+        "holeSeedEntityIds": [],
+        "id": "lens",
+        "outerSeedEntityId": "a"
+      }
+    ]
+  },
+  "title": "Vesica",
+  "version": 6
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Duskwing",
+  "idea": "Under a shielded lamp the light falls in one narrow cone, and a moth opens its wings beside it",
+  "unit": "u",
+  "let": {"u":4,"g":"2.25u","k0":"1.25u","k1":"6.5u","tx":80,"ty":-40,"top":-30,"ly":"top - g - 0.5u","hx":"4.25u"},
+  "colors": {"Night":"#0f2f40","Lamp light":"#f2a516"},
+  "shapes": {
+    "outer": {"r":"20u","label":"Wing circle","circle":[0,"ly"]},
+    "field": {"poly":[[0,"top"],[5,"top"],["tx","ty"],[110,"ty"],[110,29],[0,11]],"label":"Fore wing"},
+    "fore": {"area":"outer & field"},
+    "vh": {"grow":"field","by":"g"},
+    "hind": {"circle":["hx","6u"],"r":"11u","label":"Hind wing"},
+    "rightside": {"rect":[0,"top",120,140]},
+    "cone": {"poly":[["-k0",-34],["k0",-34],["k1",74],["-k1",74]],"label":"Light cone"},
+    "shade": {"circle":[0,"ly"],"r":"5u","label":"Lamp"},
+    "upper": {"rect":["-5u","ly - 5u","10u","5u"]},
+    "dom": {"area":"shade & upper"},
+    "wr": {"area":"(fore + ((hind & rightside) - vh)) - cone"},
+    "wl": {"mirror":"wr"}
+  },
+  "mark": [
+    {"id":"wings","area":"wr + wl","fill":"Night","round":1},
+    {"id":"lamp","area":"dom","fill":"Lamp light","round":1}
+  ],
+  "word": {"text":"Duskwing","font":"Barlow Condensed","weight":600,"tracking":5,"height":"mark.h * 0.4","gap":"5u","fill":"Night"}
+}
