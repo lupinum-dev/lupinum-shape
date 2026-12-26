@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- A letter on a grid: a trapezoid with a round counter and a circular notch in its base.
+       Tests fills that subtract circles (inside the trapezoid, outside both circles). -->
+  <path fill-rule="evenodd" fill="#1f2a44" d="M60 20H140L180 180H130A30 30 0 0 0 70 180H20Z M100 73A22 22 0 1 0 100 117A22 22 0 1 0 100 73Z"/>
+</svg>

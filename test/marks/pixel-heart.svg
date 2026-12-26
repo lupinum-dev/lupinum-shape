@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 82 70" width="82" height="70">
+  <title>Pixel grid: a heart on a 12-unit module</title>
+  <path d="M 12 0 H 22 V 10 H 12 Z" fill="#1d1d1f"/>
+  <path d="M 24 0 H 34 V 10 H 24 Z" fill="#1d1d1f"/>
+  <path d="M 48 0 H 58 V 10 H 48 Z" fill="#1d1d1f"/>
+  <path d="M 60 0 H 70 V 10 H 60 Z" fill="#1d1d1f"/>
+  <path d="M 0 12 H 10 V 22 H 0 Z" fill="#1d1d1f"/>
+  <path d="M 12 12 H 22 V 22 H 12 Z" fill="#1d1d1f"/>
+  <path d="M 24 12 H 34 V 22 H 24 Z" fill="#1d1d1f"/>
+  <path d="M 36 12 H 46 V 22 H 36 Z" fill="#1d1d1f"/>
+  <path d="M 48 12 H 58 V 22 H 48 Z" fill="#1d1d1f"/>
+  <path d="M 60 12 H 70 V 22 H 60 Z" fill="#1d1d1f"/>
+  <path d="M 72 12 H 82 V 22 H 72 Z" fill="#1d1d1f"/>
+  <path d="M 0 24 H 10 V 34 H 0 Z" fill="#1d1d1f"/>
+  <path d="M 12 24 H 22 V 34 H 12 Z" fill="#1d1d1f"/>
+  <path d="M 24 24 H 34 V 34 H 24 Z" fill="#1d1d1f"/>
+  <path d="M 36 24 H 46 V 34 H 36 Z" fill="#1d1d1f"/>
+  <path d="M 48 24 H 58 V 34 H 48 Z" fill="#1d1d1f"/>
+  <path d="M 60 24 H 70 V 34 H 60 Z" fill="#1d1d1f"/>
+  <path d="M 72 24 H 82 V 34 H 72 Z" fill="#1d1d1f"/>
+  <path d="M 12 36 H 22 V 46 H 12 Z" fill="#1d1d1f"/>
+  <path d="M 24 36 H 34 V 46 H 24 Z" fill="#1d1d1f"/>
+  <path d="M 36 36 H 46 V 46 H 36 Z" fill="#1d1d1f"/>
+  <path d="M 48 36 H 58 V 46 H 48 Z" fill="#1d1d1f"/>
+  <path d="M 60 36 H 70 V 46 H 60 Z" fill="#1d1d1f"/>
+  <path d="M 24 48 H 34 V 58 H 24 Z" fill="#1d1d1f"/>
+  <path d="M 36 48 H 46 V 58 H 36 Z" fill="#1d1d1f"/>
+  <path d="M 48 48 H 58 V 58 H 48 Z" fill="#1d1d1f"/>
+  <path d="M 36 60 H 46 V 70 H 36 Z" fill="#1d1d1f"/>
+</svg>

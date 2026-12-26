@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 150" width="150" height="150">
+  <title>Multicolour: four forms in a 2 × 2 grid</title>
+  <path d="M 0 0 H 70 V 70 H 0 Z" fill="#2f5d50"/>
+  <path d="M 80 0 A 70 70 0 0 1 150 70 H 80 Z" fill="#e0a526"/>
+  <path d="M 0 80 H 70 V 150 A 70 70 0 0 1 0 80 Z" fill="#c8553d"/>
+  <path d="M 80 115 A 35 35 0 0 1 150 115 A 35 35 0 0 1 80 115 Z" fill="#3a6ea5"/>
+</svg>

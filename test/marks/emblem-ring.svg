@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <title>Emblem: a mountain and a sun inside a ring</title>
+  <path d="M 10 100 A 90 90 0 0 1 190 100 A 90 90 0 0 1 10 100 Z M 20 100 A 80 80 0 0 1 180 100 A 80 80 0 0 1 20 100 Z" fill="#1d1d1f" fill-rule="evenodd"/>
+  <path d="M 50 140 L 100 60 L 150 140 Z" fill="#1d1d1f"/>
+  <path d="M 122 74 A 10 10 0 0 1 142 74 A 10 10 0 0 1 122 74 Z" fill="#1d1d1f"/>
+</svg>

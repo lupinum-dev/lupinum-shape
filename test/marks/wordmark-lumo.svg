@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 252 110" width="252" height="110">
+  <title>Wordmark: lumo in outlines, one stem weight</title>
+  <path d="M 0 10 H 14 V 100 H 0 Z" fill="#1d1d1f"/>
+  <path d="M 28 40 V 70 A 30 30 0 0 0 88 70 V 40 H 74 V 70 A 16 16 0 0 1 42 70 V 40 Z" fill="#1d1d1f"/>
+  <path d="M 102 100 V 62 A 22 22 0 0 1 139 45.906523 A 22 22 0 0 1 176 62 V 100 H 162 V 62 A 8 8 0 0 0 146 62 V 100 H 132 V 62 A 8 8 0 0 0 116 62 V 100 Z" fill="#1d1d1f"/>
+  <path d="M 192 70 A 30 30 0 0 1 252 70 A 30 30 0 0 1 192 70 Z M 206 70 A 16 16 0 0 1 238 70 A 16 16 0 0 1 206 70 Z" fill="#1d1d1f" fill-rule="evenodd"/>
+</svg>

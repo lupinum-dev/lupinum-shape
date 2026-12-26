@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- A disc cut by an S-curve from edge to edge. Tests edges that end on a circle. -->
+  <path d="M10 100C60 60 140 140 190 100A90 90 0 0 0 10 100z" fill="#1d4fd6"/>
+  <path d="M10 100C60 60 140 140 190 100A90 90 0 0 1 10 100z" fill="#e3262f"/>
+</svg>

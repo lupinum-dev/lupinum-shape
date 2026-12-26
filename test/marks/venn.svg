@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 140">
+  <!-- Two crossing circles: three areas, each its own colour. Tests fills where outlines overlap. -->
+  <path d="M110 21.266a60 60 0 1 0 0 97.468a60 60 0 0 1 0-97.468z" fill="#d6283a"/>
+  <path d="M110 21.266a60 60 0 1 1 0 97.468a60 60 0 0 0 0-97.468z" fill="#f3a61c"/>
+  <path d="M110 21.266a60 60 0 0 1 0 97.468a60 60 0 0 1 0-97.468z" fill="#f0612a"/>
+</svg>
