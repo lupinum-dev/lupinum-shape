@@ -1,6 +1,6 @@
 {
   "name": "@lupinum/shape-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "MCP server that lets an AI agent design logos from exact geometry.",
   "keywords": [
     "agent",
