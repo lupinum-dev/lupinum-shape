@@ -182,6 +182,9 @@ importers:
       '@resvg/resvg-js':
         specifier: 'catalog:'
         version: 2.6.2
+      wawoff2:
+        specifier: 'catalog:'
+        version: 2.0.1
 
   packages/shape-mcp:
     dependencies:
