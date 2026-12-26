@@ -10,8 +10,8 @@ that file: slides, a PDF, mockups, the delivery files and a project for Shape St
 | Logo                                    | Brief                                                                                     | Result                                                                                              |
 | --------------------------------------- | ----------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
 | [Pegel](logos/pegel.logo.json)          | River gauges and flood warnings for councils. Calm and exact. No wave, no water drop.      | [Sketches](logos/pegel/sketches.png), [presentation](logos/pegel/pegel-presentation.pdf)            |
-| [Threeleaf](logos/threeleaf.logo.json)  | Organic seed from three family farms. Must work as a one-colour stamp on a paper bag.     | [Presentation](logos/threeleaf/threeleaf-presentation.pdf), [mockups](logos/threeleaf/mockups)      |
-| [Duskwing](logos/duskwing.logo.json)    | Street lights that do not harm insects. Night and light, but no light bulb.               | [Presentation](logos/duskwing/duskwing-presentation.pdf), [mockups](logos/duskwing/mockups)         |
+| [Fermata](logos/fermata.logo.json) | A small hall for chamber music. Calm and confident. No violin, no clef. | [Presentation](logos/fermata/fermata-presentation.pdf), [mockups](logos/fermata/mockups) |
+| [Tandem](logos/tandem.logo.json) | Cargo bikes that a whole city shares. Easy to see in traffic. No drawing of a bicycle. | [Presentation](logos/tandem/tandem-presentation.pdf), [mockups](logos/tandem/mockups) |
 | [Lupinum Shape](logos/shape.logo.json)  | The mark of this project: an S cut from a square and one circle.                          | [Icon](../docs/public/icon-light.svg)                                                               |
 
 `logos/` is a working folder like the one the MCP server writes. To open it with your own agent, start

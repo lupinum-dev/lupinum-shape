@@ -1,0 +1,45 @@
+{
+  "present": {
+    "look": "gallery",
+    "client": "Tandem",
+    "language": "en",
+    "accent": "#e0561b",
+    "words": {
+      "cover": {
+        "text": "Cargo bikes that a whole city shares."
+      },
+      "mark": {
+        "title": "Two parts, one T",
+        "text": "Two riders, one behind the other. Each part ends in a quarter of a wheel."
+      },
+      "construction": {
+        "title": "Two bars, one wheel",
+        "text": "Both bars are three units wide. The same circle rounds one end of each."
+      },
+      "colour": {
+        "title": "Easy to find in a street",
+        "text": "One clear blue, so a bike is seen from across the road."
+      }
+    },
+    "font": "Inter"
+  },
+  "mockups": {
+    "scenes": [
+      "app",
+      "cards",
+      "sign",
+      "website",
+      "report"
+    ],
+    "texts": {
+      "person": "Jonas Berg",
+      "role": "City operations",
+      "address": "12 Harbour Street, Hillcrest",
+      "phone": "+44 1632 960 377",
+      "web": "tandem.example",
+      "claim": "Carry more together.",
+      "menu": "Find a bike, Cities, Prices",
+      "report": "City report 2027"
+    }
+  }
+}

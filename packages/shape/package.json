@@ -73,7 +73,8 @@
     "effect": "catalog:"
   },
   "devDependencies": {
-    "@resvg/resvg-js": "catalog:"
+    "@resvg/resvg-js": "catalog:",
+    "wawoff2": "catalog:"
   },
   "engines": {
     "node": "^22.18.0 || ^24.0.0 || ^26.0.0"

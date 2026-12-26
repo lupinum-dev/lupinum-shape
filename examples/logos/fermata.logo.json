@@ -1,0 +1,23 @@
+{
+  "title": "Fermata",
+  "idea": "One sound in rings: below the line the same rings follow, one step later",
+  "unit": "u",
+  "let": {"u":10},
+  "colors": {"Plum":"#3d1231"},
+  "shapes": {
+    "r1": {"circle":[0,0],"r":"u/2","label":"Point"},
+    "r2": {"circle":[0,0],"r":"1.5u"},
+    "r3": {"circle":[0,0],"r":"2.5u"},
+    "r4": {"circle":[0,0],"r":"3.5u"},
+    "r5": {"circle":[0,0],"r":"4.5u","label":"Outer ring"},
+    "above": {"rect":["-5u","-5u","10u","5u"]},
+    "below": {"rect":["-5u",0,"10u","5u"]},
+    "line": {"axis":"y=0"}
+  },
+  "mark": [
+    {"id":"sound","area":"(r5 - r4) & above + (r3 - r2) & above + r1 & above","fill":"Plum"},
+    {"id":"echo","area":"(r4 - r3) & below + (r2 - r1) & below","fill":"Plum"}
+  ],
+  "word": {"text":"Fermata","font":"EB Garamond","weight":600,"tracking":-5,"height":"3.5u","gap":"2.5u","place":"right","align":"center","fill":"Plum"},
+  "small": "fermata-small"
+}

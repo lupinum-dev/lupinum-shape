@@ -14,7 +14,7 @@
   <a href="https://discord.lupinum.com"><img alt="Discord" src="https://img.shields.io/badge/Discord-join%20the%20chat-5865F2?logo=discord&logoColor=white"></a>
 </p>
 
-![From left to right: construction, cover and van of the Pegel example, made by an agent](docs/public/images/overview.png)
+![From left to right: the construction of Fermata, a Pegel business card and the Tandem app icon, made by an agent](docs/public/images/overview.png)
 
 ## Why use Lupinum Shape?
 
@@ -25,7 +25,7 @@ You get a full logo project from one conversation:
 1. a numbered sheet of 16 to 24 rough ideas, from which you choose;
 2. a clean mark with its name, checked down to 16 px;
 3. a presentation (PDF, SVG, PNG) whose numbers are measured in the mark;
-4. mockups with real words, from the business card to the van;
+4. mockups with real words, from the business card to the shop sign;
 5. a delivery folder with mark, wordmark, lockups, app icon and favicon.
 
 ## Installation
@@ -60,7 +60,7 @@ Answer with a number, then ask for the presentation, the mockups and the files. 
 
 ## Examples
 
-[Pegel, Threeleaf and Duskwing](examples/README.md) are complete projects with brief, description, slides and mockups. The companies are invented.
+[Pegel, Fermata and Tandem](examples/README.md) are complete projects with brief, description, slides and mockups. The companies are invented.
 
 ## Draw by hand
 

@@ -2,7 +2,7 @@
 
 An MCP server that lets an AI agent design logos from exact geometry: sketches, clean marks, client slides, mockups and delivery files.
 
-![Construction, cover and van of the Pegel example, made by an agent](https://raw.githubusercontent.com/lupinum-dev/lupinum-shape/main/docs/public/images/overview.png)
+![The construction of Fermata, a Pegel business card and the Tandem app icon, made by an agent](https://raw.githubusercontent.com/lupinum-dev/lupinum-shape/main/docs/public/images/overview.png)
 
 ## Use
 

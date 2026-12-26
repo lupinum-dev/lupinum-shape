@@ -548,6 +548,21 @@ test("choices that would change nothing are refused", async () => {
   await refused("mockups", { texts: { company: "x" } }, 'no "company"');
 });
 
+test("a mockup SVG carries its own fonts, so it looks the same without them installed", async () => {
+  await call("draw", { name: "carries", logo: pair(phi) });
+  await call("mockups", { name: "carries", scenes: ["cards", "sign"] });
+  const cards = await readFile(path.join(root, "carries/mockups/cards.svg"), "utf8");
+  const used = new Set([...cards.matchAll(/<text[^>]* font-weight="(\d+)"/g)].map((m) => m[1]));
+  const carried = new Set(
+    [...cards.matchAll(/@font-face{[^}]*font-weight:(\d+)/g)].map((m) => m[1]),
+  );
+  expect(used.size).toBeGreaterThan(0);
+  expect(carried).toEqual(used);
+  // Outlines only: nothing to carry.
+  const sign = await readFile(path.join(root, "carries/mockups/sign.svg"), "utf8");
+  expect(sign).not.toContain("@font-face");
+});
+
 test("mockups speak the language of the slides", async () => {
   await call("draw", { name: "english", logo: pair(phi) });
   await call("present", { name: "english", language: "en", slides: ["mark"] });

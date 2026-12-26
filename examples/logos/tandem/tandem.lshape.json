@@ -1,0 +1,5422 @@
+{
+  "presentation": {
+    "decks": [
+      {
+        "id": "presentation",
+        "name": "Tandem · Gallery",
+        "unit": {
+          "value": 10,
+          "symbol": "u"
+        },
+        "palette": {
+          "paper": "#ffffff",
+          "ink": "#111111",
+          "accent": "#e0561b",
+          "muted": "#727272",
+          "line": "#e6e6e6"
+        },
+        "styles": {
+          "display": {
+            "family": "Playfair Display",
+            "size": 124,
+            "weight": 400,
+            "tracking": -15,
+            "leading": 1.02
+          },
+          "title": {
+            "family": "Inter",
+            "size": 67,
+            "weight": 600,
+            "tracking": -5,
+            "leading": 1.08
+          },
+          "lead": {
+            "family": "Inter",
+            "size": 30,
+            "weight": 600,
+            "italic": false,
+            "leading": 1.32
+          },
+          "body": {
+            "family": "Inter",
+            "size": 27,
+            "weight": 400,
+            "leading": 1.55
+          },
+          "label": {
+            "family": "Inter",
+            "size": 18,
+            "weight": 500,
+            "tracking": 140,
+            "paint": "muted",
+            "upper": true
+          },
+          "caption": {
+            "family": "Inter",
+            "size": 20,
+            "weight": 400,
+            "leading": 1.45,
+            "paint": "muted"
+          },
+          "measure": {
+            "family": "Inter",
+            "size": 24,
+            "weight": 500,
+            "tracking": 0,
+            "paint": "accent"
+          },
+          "numeral": {
+            "family": "Playfair Display",
+            "size": 230,
+            "weight": 700,
+            "paint": "ink"
+          }
+        },
+        "background": "paper",
+        "slides": [
+          {
+            "id": "cover",
+            "name": "Cover",
+            "elements": [
+              {
+                "tool": "mark",
+                "id": "m",
+                "frame": {
+                  "x": 460,
+                  "y": 230,
+                  "w": 1000,
+                  "h": 480
+                }
+              },
+              {
+                "tool": "rule",
+                "x1": 120,
+                "y1": 900,
+                "x2": 1800,
+                "y2": 900,
+                "line": {
+                  "paint": "line",
+                  "width": 1
+                }
+              },
+              {
+                "tool": "text",
+                "x": 120,
+                "y": 962,
+                "text": "Tandem",
+                "font": {
+                  "style": "lead"
+                }
+              },
+              {
+                "tool": "text",
+                "x": 1800,
+                "y": 962,
+                "text": "Cargo bikes that a whole city shares.",
+                "font": {
+                  "style": "body",
+                  "paint": "muted",
+                  "align": "end"
+                }
+              }
+            ]
+          },
+          {
+            "id": "mark",
+            "name": "Mark",
+            "elements": [
+              {
+                "tool": "mark",
+                "id": "m",
+                "frame": {
+                  "x": 560,
+                  "y": 150,
+                  "w": 800,
+                  "h": 600
+                },
+                "only": [
+                  "t"
+                ]
+              },
+              {
+                "tool": "text",
+                "x": 960,
+                "y": 850,
+                "text": "Two parts, one T",
+                "font": {
+                  "style": "lead",
+                  "size": 40,
+                  "align": "middle"
+                }
+              },
+              {
+                "tool": "text",
+                "x": 960,
+                "y": 912,
+                "text": "Two riders, one behind the other. Each part ends in a quarter of a\nwheel.",
+                "font": {
+                  "style": "body",
+                  "align": "middle"
+                }
+              }
+            ]
+          },
+          {
+            "id": "construction",
+            "name": "Construction",
+            "elements": [
+              {
+                "tool": "mark",
+                "id": "m",
+                "frame": {
+                  "x": 760,
+                  "y": 90,
+                  "w": 1040,
+                  "h": 900
+                },
+                "view": {
+                  "x": -57.2,
+                  "y": -52.2,
+                  "w": 114.4,
+                  "h": 104.4
+                },
+                "paint": "ink",
+                "only": [
+                  "t"
+                ],
+                "opacity": 0.13
+              },
+              {
+                "tool": "shapes",
+                "on": "m",
+                "ids": [
+                  "bar1",
+                  "bar1:1",
+                  "bar1:2",
+                  "corner1:2",
+                  "bar2",
+                  "bar2:1",
+                  "bar2:3",
+                  "corner2:3"
+                ],
+                "line": {
+                  "paint": "#eea282",
+                  "width": 1.2
+                }
+              },
+              {
+                "tool": "shapes",
+                "on": "m",
+                "ids": [
+                  "wheel1",
+                  "wheel2"
+                ],
+                "line": {
+                  "paint": "accent",
+                  "width": 1.3
+                },
+                "centers": {
+                  "size": 3,
+                  "paint": "accent"
+                }
+              },
+              {
+                "tool": "edges",
+                "on": "m",
+                "parts": [
+                  "t"
+                ],
+                "line": {
+                  "paint": "ink",
+                  "width": 2.6
+                },
+                "joins": {
+                  "size": 5,
+                  "paint": "ink"
+                }
+              },
+              {
+                "tool": "rule",
+                "x1": 1320.8909124242614,
+                "y1": 401.3429807465651,
+                "x2": 1338.73691992899,
+                "y2": 403.692452206526,
+                "line": {
+                  "paint": "accent",
+                  "width": 1.3
+                }
+              },
+              {
+                "tool": "text",
+                "x": 1374.1914403880273,
+                "y": 411.9070326128411,
+                "text": "Wheel",
+                "font": {
+                  "style": "body",
+                  "size": 20,
+                  "paint": "accent",
+                  "align": "middle"
+                }
+              },
+              {
+                "tool": "rule",
+                "x1": 1409.310344827586,
+                "y1": 712.4137931034483,
+                "x2": 1427.310344827586,
+                "y2": 712.4137931034483,
+                "line": {
+                  "paint": "accent",
+                  "width": 1.3
+                }
+              },
+              {
+                "tool": "text",
+                "x": 1491.310344827586,
+                "y": 719.4137931034483,
+                "text": "Same wheel",
+                "font": {
+                  "style": "body",
+                  "size": 20,
+                  "paint": "accent",
+                  "align": "middle"
+                }
+              },
+              {
+                "tool": "rule",
+                "x1": 1581.7241379310344,
+                "y1": 108.96551724137936,
+                "x2": 1581.7241379310344,
+                "y2": 126.96551724137936,
+                "line": {
+                  "paint": "accent",
+                  "width": 1.3
+                }
+              },
+              {
+                "tool": "text",
+                "x": 1581.7241379310344,
+                "y": 151.96551724137936,
+                "text": "First rider",
+                "font": {
+                  "style": "body",
+                  "size": 20,
+                  "paint": "accent",
+                  "align": "middle"
+                }
+              },
+              {
+                "tool": "rule",
+                "x1": 1215.344827586207,
+                "y1": 453.7931034482759,
+                "x2": 1215.344827586207,
+                "y2": 435.7931034482759,
+                "line": {
+                  "paint": "accent",
+                  "width": 1.3
+                }
+              },
+              {
+                "tool": "text",
+                "x": 1215.344827586207,
+                "y": 424.7931034482759,
+                "text": "Second rider",
+                "font": {
+                  "style": "body",
+                  "size": 20,
+                  "paint": "accent",
+                  "align": "middle"
+                }
+              },
+              {
+                "tool": "box",
+                "x": 120,
+                "y": 888,
+                "w": 13,
+                "h": 13,
+                "paint": "ink",
+                "line": {
+                  "paint": "ink",
+                  "width": 1.25
+                },
+                "radius": 6.5
+              },
+              {
+                "tool": "text",
+                "x": 152,
+                "y": 900,
+                "text": "smooth joint",
+                "font": {
+                  "style": "caption"
+                }
+              },
+              {
+                "tool": "box",
+                "x": 120,
+                "y": 926,
+                "w": 13,
+                "h": 13,
+                "line": {
+                  "paint": "ink",
+                  "width": 1.25
+                },
+                "radius": 6.5
+              },
+              {
+                "tool": "text",
+                "x": 152,
+                "y": 938,
+                "text": "corner",
+                "font": {
+                  "style": "caption"
+                }
+              },
+              {
+                "tool": "text",
+                "x": 120,
+                "y": 132,
+                "text": "Construction",
+                "font": {
+                  "style": "label"
+                }
+              },
+              {
+                "tool": "text",
+                "x": 120,
+                "y": 221.7,
+                "text": "Two bars, one wheel",
+                "font": {
+                  "style": "title",
+                  "size": 62
+                }
+              },
+              {
+                "tool": "text",
+                "x": 120,
+                "y": 297.7,
+                "text": "Both bars are three units wide. The\nsame circle rounds one end of each.",
+                "font": {
+                  "style": "body"
+                }
+              }
+            ]
+          },
+          {
+            "id": "grid",
+            "name": "Grid",
+            "elements": [
+              {
+                "tool": "mark",
+                "id": "m",
+                "frame": {
+                  "x": 760,
+                  "y": 90,
+                  "w": 1040,
+                  "h": 900
+                },
+                "pad": 130,
+                "paint": "ink",
+                "only": [
+                  "t"
+                ],
+                "opacity": 0.16
+              },
+              {
+                "tool": "grid",
+                "on": "m",
+                "step": 1,
+                "origin": {
+                  "x": 0,
+                  "y": 0
+                },
+                "line": {
+                  "paint": "#b8b8b8",
+                  "width": 1
+                }
+              },
+              {
+                "tool": "edges",
+                "on": "m",
+                "parts": [
+                  "t"
+                ],
+                "line": {
+                  "paint": "ink",
+                  "width": 2.4
+                }
+              },
+              {
+                "tool": "measure",
+                "on": "m",
+                "kind": "distance",
+                "from": {
+                  "x": -55,
+                  "y": 50
+                },
+                "to": {
+                  "x": 55,
+                  "y": 50
+                },
+                "offset": -60,
+                "axis": "x",
+                "text": "11 u",
+                "at": "middle",
+                "ends": "tick",
+                "line": {
+                  "paint": "accent",
+                  "width": 1.3
+                },
+                "font": {
+                  "style": "measure"
+                }
+              },
+              {
+                "tool": "measure",
+                "on": "m",
+                "kind": "distance",
+                "from": {
+                  "x": 55,
+                  "y": -50
+                },
+                "to": {
+                  "x": 55,
+                  "y": 50
+                },
+                "offset": 60,
+                "axis": "y",
+                "text": "10 u",
+                "at": "middle",
+                "ends": "tick",
+                "line": {
+                  "paint": "accent",
+                  "width": 1.3
+                },
+                "font": {
+                  "style": "measure"
+                }
+              },
+              {
+                "tool": "text",
+                "x": 120,
+                "y": 132,
+                "text": "Grid",
+                "font": {
+                  "style": "label"
+                }
+              },
+              {
+                "tool": "text",
+                "x": 120,
+                "y": 223.45,
+                "text": "11 × 10 u",
+                "font": {
+                  "style": "title",
+                  "size": 67
+                }
+              },
+              {
+                "tool": "text",
+                "x": 120,
+                "y": 299.45,
+                "text": "One cell is 1 u wide.",
+                "font": {
+                  "style": "body"
+                }
+              }
+            ]
+          },
+          {
+            "id": "lockup",
+            "name": "Wordmark",
+            "elements": [
+              {
+                "tool": "mark",
+                "id": "m",
+                "frame": {
+                  "x": 260,
+                  "y": 400,
+                  "w": 1400,
+                  "h": 560
+                },
+                "pad": 60
+              },
+              {
+                "tool": "measure",
+                "on": "m",
+                "kind": "distance",
+                "from": {
+                  "x": 55,
+                  "y": 50.88590604026846
+                },
+                "to": {
+                  "x": 85,
+                  "y": 50.88590604026846
+                },
+                "offset": -46,
+                "axis": "x",
+                "text": "3 u",
+                "at": "middle",
+                "ends": "tick",
+                "line": {
+                  "paint": "accent",
+                  "width": 1.3
+                },
+                "font": {
+                  "style": "measure"
+                }
+              },
+              {
+                "tool": "measure",
+                "on": "m",
+                "kind": "distance",
+                "from": {
+                  "x": 394.0072483221477,
+                  "y": -10
+                },
+                "to": {
+                  "x": 394.0072483221477,
+                  "y": 50
+                },
+                "offset": 46,
+                "axis": "y",
+                "text": "6 u",
+                "at": "middle",
+                "ends": "tick",
+                "line": {
+                  "paint": "accent",
+                  "width": 1.3
+                },
+                "font": {
+                  "style": "measure"
+                }
+              },
+              {
+                "tool": "measure",
+                "on": "m",
+                "kind": "distance",
+                "from": {
+                  "x": -55,
+                  "y": -50
+                },
+                "to": {
+                  "x": -55,
+                  "y": 50
+                },
+                "offset": -46,
+                "axis": "y",
+                "text": "10 u",
+                "at": "middle",
+                "ends": "tick",
+                "line": {
+                  "paint": "accent",
+                  "width": 1.3
+                },
+                "font": {
+                  "style": "measure"
+                }
+              },
+              {
+                "tool": "text",
+                "x": 120,
+                "y": 132,
+                "text": "Lockup",
+                "font": {
+                  "style": "label"
+                }
+              },
+              {
+                "tool": "text",
+                "x": 120,
+                "y": 223.45,
+                "text": "Mark and name",
+                "font": {
+                  "style": "title",
+                  "size": 67
+                }
+              },
+              {
+                "tool": "text",
+                "x": 120,
+                "y": 299.45,
+                "text": "A capital is 6 u high, the mark 10 u.",
+                "font": {
+                  "style": "body"
+                }
+              }
+            ]
+          },
+          {
+            "id": "clearspace",
+            "name": "Clear space",
+            "elements": [
+              {
+                "tool": "mark",
+                "id": "m",
+                "frame": {
+                  "x": 760,
+                  "y": 90,
+                  "w": 1040,
+                  "h": 900
+                },
+                "view": {
+                  "x": -122.2,
+                  "y": -117.2,
+                  "w": 583.4072483221477,
+                  "h": 235.28590604026846
+                }
+              },
+              {
+                "tool": "zone",
+                "on": "m",
+                "by": 6,
+                "hatch": true,
+                "line": {
+                  "paint": "accent",
+                  "width": 1.2
+                },
+                "opacity": 0.6
+              },
+              {
+                "tool": "measure",
+                "on": "m",
+                "kind": "distance",
+                "from": {
+                  "x": 394.0072483221477,
+                  "y": 110.88590604026845
+                },
+                "to": {
+                  "x": 454.0072483221477,
+                  "y": 110.88590604026845
+                },
+                "offset": -34,
+                "axis": "x",
+                "text": "6 u",
+                "at": "middle",
+                "ends": "tick",
+                "line": {
+                  "paint": "accent",
+                  "width": 1.3
+                },
+                "font": {
+                  "style": "measure"
+                }
+              },
+              {
+                "tool": "text",
+                "x": 120,
+                "y": 132,
+                "text": "Clear space",
+                "font": {
+                  "style": "label"
+                }
+              },
+              {
+                "tool": "text",
+                "x": 120,
+                "y": 222.75,
+                "text": "Room on every side",
+                "font": {
+                  "style": "title",
+                  "size": 65
+                }
+              },
+              {
+                "tool": "text",
+                "x": 120,
+                "y": 298.75,
+                "text": "Keep the height of a capital letter free\non every side: 6 u.",
+                "font": {
+                  "style": "body"
+                }
+              }
+            ]
+          },
+          {
+            "id": "colour",
+            "name": "Colour",
+            "elements": [
+              {
+                "tool": "text",
+                "x": 120,
+                "y": 132,
+                "text": "Colour",
+                "font": {
+                  "style": "label"
+                }
+              },
+              {
+                "tool": "text",
+                "x": 120,
+                "y": 223.45,
+                "text": "Easy to find in a street",
+                "font": {
+                  "style": "title",
+                  "size": 67
+                }
+              },
+              {
+                "tool": "text",
+                "x": 120,
+                "y": 299.45,
+                "text": "One clear blue, so a bike is seen from across the road.",
+                "font": {
+                  "style": "body"
+                }
+              },
+              {
+                "tool": "box",
+                "x": 120,
+                "y": 381.3,
+                "w": 1023.408,
+                "h": 508.7,
+                "paint": "#1f3fd0",
+                "line": {
+                  "paint": "line",
+                  "width": 1
+                }
+              },
+              {
+                "tool": "mark",
+                "id": "c0",
+                "frame": {
+                  "x": 160,
+                  "y": 429.3,
+                  "w": 280,
+                  "h": 254.54545454545453
+                },
+                "paint": "#ffffff",
+                "parts": {},
+                "only": [
+                  "t"
+                ]
+              },
+              {
+                "tool": "text",
+                "x": 160,
+                "y": 820,
+                "text": "#1F3FD0",
+                "font": {
+                  "style": "body",
+                  "size": 32,
+                  "weight": 600,
+                  "paint": "#ffffff"
+                }
+              },
+              {
+                "tool": "text",
+                "x": 160,
+                "y": 854,
+                "text": "RGB 31 63 208 · contrast on white 7.8 : 1",
+                "font": {
+                  "style": "caption",
+                  "paint": "#ffffff"
+                }
+              },
+              {
+                "tool": "text",
+                "x": 120,
+                "y": 930,
+                "text": "Lane blue",
+                "font": {
+                  "style": "caption"
+                }
+              },
+              {
+                "tool": "box",
+                "x": 1167.408,
+                "y": 381.3,
+                "w": 632.592,
+                "h": 508.7,
+                "paint": "#ffffff",
+                "line": {
+                  "paint": "line",
+                  "width": 1
+                }
+              },
+              {
+                "tool": "mark",
+                "id": "c1",
+                "frame": {
+                  "x": 1207.408,
+                  "y": 429.3,
+                  "w": 280,
+                  "h": 254.54545454545453
+                },
+                "paint": "#111111",
+                "parts": {
+                  "t": {
+                    "paint": "#1f3fd0"
+                  },
+                  "word": {
+                    "paint": "#1f3fd0"
+                  }
+                },
+                "only": [
+                  "t"
+                ]
+              },
+              {
+                "tool": "text",
+                "x": 1207.408,
+                "y": 820,
+                "text": "#FFFFFF",
+                "font": {
+                  "style": "body",
+                  "size": 32,
+                  "weight": 600,
+                  "paint": "#111111"
+                }
+              },
+              {
+                "tool": "text",
+                "x": 1207.408,
+                "y": 854,
+                "text": "RGB 255 255 255",
+                "font": {
+                  "style": "caption",
+                  "paint": "#111111"
+                }
+              },
+              {
+                "tool": "text",
+                "x": 1167.408,
+                "y": 930,
+                "text": "White",
+                "font": {
+                  "style": "caption"
+                }
+              }
+            ]
+          },
+          {
+            "id": "small",
+            "name": "Small sizes",
+            "elements": [
+              {
+                "tool": "text",
+                "x": 120,
+                "y": 132,
+                "text": "Small sizes",
+                "font": {
+                  "style": "label"
+                }
+              },
+              {
+                "tool": "text",
+                "x": 120,
+                "y": 223.45,
+                "text": "From sign to browser tab",
+                "font": {
+                  "style": "title",
+                  "size": 67
+                }
+              },
+              {
+                "tool": "text",
+                "x": 120,
+                "y": 299.45,
+                "text": "Even at 16 px every line and gap is at least one pixel wide.",
+                "font": {
+                  "style": "body"
+                }
+              },
+              {
+                "tool": "mark",
+                "id": "s400",
+                "frame": {
+                  "x": 120,
+                  "y": 400,
+                  "w": 400,
+                  "h": 400
+                },
+                "only": [
+                  "t"
+                ]
+              },
+              {
+                "tool": "text",
+                "x": 320,
+                "y": 866,
+                "text": "400 px",
+                "font": {
+                  "style": "caption",
+                  "align": "middle"
+                }
+              },
+              {
+                "tool": "mark",
+                "id": "s220",
+                "frame": {
+                  "x": 684,
+                  "y": 580,
+                  "w": 220,
+                  "h": 220
+                },
+                "only": [
+                  "t"
+                ]
+              },
+              {
+                "tool": "text",
+                "x": 794,
+                "y": 866,
+                "text": "220 px",
+                "font": {
+                  "style": "caption",
+                  "align": "middle"
+                }
+              },
+              {
+                "tool": "mark",
+                "id": "s128",
+                "frame": {
+                  "x": 1068,
+                  "y": 672,
+                  "w": 128,
+                  "h": 128
+                },
+                "only": [
+                  "t"
+                ]
+              },
+              {
+                "tool": "text",
+                "x": 1132,
+                "y": 866,
+                "text": "128 px",
+                "font": {
+                  "style": "caption",
+                  "align": "middle"
+                }
+              },
+              {
+                "tool": "mark",
+                "id": "s64",
+                "frame": {
+                  "x": 1360,
+                  "y": 736,
+                  "w": 64,
+                  "h": 64
+                },
+                "only": [
+                  "t"
+                ]
+              },
+              {
+                "tool": "text",
+                "x": 1392,
+                "y": 866,
+                "text": "64 px",
+                "font": {
+                  "style": "caption",
+                  "align": "middle"
+                }
+              },
+              {
+                "tool": "mark",
+                "id": "s32",
+                "frame": {
+                  "x": 1588,
+                  "y": 768,
+                  "w": 32,
+                  "h": 32
+                },
+                "only": [
+                  "t"
+                ]
+              },
+              {
+                "tool": "text",
+                "x": 1604,
+                "y": 866,
+                "text": "32 px",
+                "font": {
+                  "style": "caption",
+                  "align": "middle"
+                }
+              },
+              {
+                "tool": "mark",
+                "id": "s16",
+                "frame": {
+                  "x": 1784,
+                  "y": 784,
+                  "w": 16,
+                  "h": 16
+                },
+                "only": [
+                  "t"
+                ]
+              },
+              {
+                "tool": "text",
+                "x": 1764,
+                "y": 866,
+                "text": "16 px",
+                "font": {
+                  "style": "caption",
+                  "align": "middle"
+                }
+              }
+            ]
+          },
+          {
+            "id": "reversed",
+            "name": "On surfaces",
+            "elements": [
+              {
+                "tool": "box",
+                "x": 0,
+                "y": 0,
+                "w": 960,
+                "h": 1080,
+                "paint": "#111111"
+              },
+              {
+                "tool": "box",
+                "x": 960,
+                "y": 0,
+                "w": 960,
+                "h": 1080,
+                "paint": "#1f3fd0"
+              },
+              {
+                "tool": "mark",
+                "id": "a",
+                "frame": {
+                  "x": 170,
+                  "y": 290,
+                  "w": 620,
+                  "h": 500
+                },
+                "paint": "#ffffff",
+                "parts": {}
+              },
+              {
+                "tool": "mark",
+                "id": "b",
+                "frame": {
+                  "x": 1130,
+                  "y": 290,
+                  "w": 620,
+                  "h": 500
+                },
+                "paint": "#ffffff",
+                "parts": {}
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "exportSettings": {
+    "includeConstruction": false,
+    "includeSource": false,
+    "padding": 0,
+    "precision": 3
+  },
+  "sketch": {
+    "points": [
+      {
+        "id": "wheel1:c",
+        "x": -25,
+        "y": -20
+      },
+      {
+        "id": "wheel2:c",
+        "x": -15,
+        "y": 20
+      },
+      {
+        "id": "bar1:p0",
+        "x": -25,
+        "y": -50
+      },
+      {
+        "id": "bar1:p1",
+        "x": 55,
+        "y": -50
+      },
+      {
+        "id": "bar1:p2",
+        "x": 55,
+        "y": -20
+      },
+      {
+        "id": "bar1:p3",
+        "x": -25,
+        "y": -20
+      },
+      {
+        "id": "corner1:p0",
+        "x": -55,
+        "y": -50
+      },
+      {
+        "id": "corner1:p1",
+        "x": -25,
+        "y": -50
+      },
+      {
+        "id": "corner1:p2",
+        "x": -25,
+        "y": -20
+      },
+      {
+        "id": "corner1:p3",
+        "x": -55,
+        "y": -20
+      },
+      {
+        "id": "bar2:p0",
+        "x": -15,
+        "y": -10
+      },
+      {
+        "id": "bar2:p1",
+        "x": 15,
+        "y": -10
+      },
+      {
+        "id": "bar2:p2",
+        "x": 15,
+        "y": 20
+      },
+      {
+        "id": "bar2:p3",
+        "x": -15,
+        "y": 20
+      },
+      {
+        "id": "corner2:p0",
+        "x": -15,
+        "y": 20
+      },
+      {
+        "id": "corner2:p1",
+        "x": 15,
+        "y": 20
+      },
+      {
+        "id": "corner2:p2",
+        "x": 15,
+        "y": 50
+      },
+      {
+        "id": "corner2:p3",
+        "x": -15,
+        "y": 50
+      },
+      {
+        "id": "word.0:p0",
+        "x": 85,
+        "y": 0.1879194630872547
+      },
+      {
+        "id": "word.0:p1",
+        "x": 85,
+        "y": -9.999999999999993
+      },
+      {
+        "id": "word.0:p2",
+        "x": 134.00671140939596,
+        "y": -9.999999999999993
+      },
+      {
+        "id": "word.0:p3",
+        "x": 134.00671140939596,
+        "y": 0.1879194630872547
+      },
+      {
+        "id": "word.0:p4",
+        "x": 115.68456375838926,
+        "y": 0.1879194630872547
+      },
+      {
+        "id": "word.0:p5",
+        "x": 115.68456375838926,
+        "y": 50
+      },
+      {
+        "id": "word.0:p6",
+        "x": 103.36241610738256,
+        "y": 50
+      },
+      {
+        "id": "word.0:p7",
+        "x": 103.36241610738256,
+        "y": 0.1879194630872547
+      },
+      {
+        "id": "word.1:p0",
+        "x": 147.22024161073824,
+        "y": 50.88590604026846
+      },
+      {
+        "id": "word.1:p1",
+        "x": 139.54910067114093,
+        "y": 49.375838926174495
+      },
+      {
+        "id": "word.1:p2",
+        "x": 134.19339597315437,
+        "y": 44.86577181208054
+      },
+      {
+        "id": "word.1:p3",
+        "x": 132.24037583892618,
+        "y": 37.395973154362416
+      },
+      {
+        "id": "word.1:p4",
+        "x": 133.62963758389262,
+        "y": 31.114093959731544
+      },
+      {
+        "id": "word.1:p5",
+        "x": 137.41487248322147,
+        "y": 27.046979865771814
+      },
+      {
+        "id": "word.1:p6",
+        "x": 142.85111409395972,
+        "y": 24.711409395973156
+      },
+      {
+        "id": "word.1:p7",
+        "x": 149.23366442953022,
+        "y": 23.583892617449667
+      },
+      {
+        "id": "word.1:p8",
+        "x": 155.535677852349,
+        "y": 22.838926174496645
+      },
+      {
+        "id": "word.1:p9",
+        "x": 159.039033557047,
+        "y": 21.751677852348994
+      },
+      {
+        "id": "word.1:p10",
+        "x": 160.14641610738255,
+        "y": 19.557046979865774
+      },
+      {
+        "id": "word.1:p11",
+        "x": 160.14641610738255,
+        "y": 19.355704697986578
+      },
+      {
+        "id": "word.1:p12",
+        "x": 159.34104697986578,
+        "y": 16.093959731543627
+      },
+      {
+        "id": "word.1:p13",
+        "x": 156.94507382550336,
+        "y": 14.060402684563762
+      },
+      {
+        "id": "word.1:p14",
+        "x": 153.09943624161073,
+        "y": 13.355704697986582
+      },
+      {
+        "id": "word.1:p15",
+        "x": 149.032322147651,
+        "y": 14.060402684563762
+      },
+      {
+        "id": "word.1:p16",
+        "x": 146.21353020134228,
+        "y": 15.93288590604027
+      },
+      {
+        "id": "word.1:p17",
+        "x": 144.60279194630874,
+        "y": 18.5503355704698
+      },
+      {
+        "id": "word.1:p18",
+        "x": 133.52896644295302,
+        "y": 16.738255033557046
+      },
+      {
+        "id": "word.1:p19",
+        "x": 137.39473825503356,
+        "y": 10.053691275167786
+      },
+      {
+        "id": "word.1:p20",
+        "x": 144.09943624161073,
+        "y": 5.865771812080538
+      },
+      {
+        "id": "word.1:p21",
+        "x": 153.1397046979866,
+        "y": 4.4161073825503365
+      },
+      {
+        "id": "word.1:p22",
+        "x": 160.18668456375838,
+        "y": 5.281879194630875
+      },
+      {
+        "id": "word.1:p23",
+        "x": 166.32762416107383,
+        "y": 7.959731543624166
+      },
+      {
+        "id": "word.1:p24",
+        "x": 170.6363489932886,
+        "y": 12.691275167785236
+      },
+      {
+        "id": "word.1:p25",
+        "x": 172.22695302013423,
+        "y": 19.67785234899329
+      },
+      {
+        "id": "word.1:p26",
+        "x": 172.22695302013423,
+        "y": 50
+      },
+      {
+        "id": "word.1:p27",
+        "x": 160.79071140939598,
+        "y": 50
+      },
+      {
+        "id": "word.1:p28",
+        "x": 160.79071140939598,
+        "y": 43.758389261744966
+      },
+      {
+        "id": "word.1:p29",
+        "x": 160.38802684563757,
+        "y": 43.758389261744966
+      },
+      {
+        "id": "word.1:p30",
+        "x": 157.48869798657717,
+        "y": 47.442953020134226
+      },
+      {
+        "id": "word.1:p31",
+        "x": 153.11957046979865,
+        "y": 49.95973154362416
+      },
+      {
+        "id": "word.1:a0",
+        "x": 144.37460402684565,
+        "y": 50.88590604026846
+      },
+      {
+        "id": "word.1:b0",
+        "x": 141.81755704697986,
+        "y": 50.38255033557047
+      },
+      {
+        "id": "word.1:a1",
+        "x": 137.280644295302,
+        "y": 48.369127516778526
+      },
+      {
+        "id": "word.1:b1",
+        "x": 135.49540939597316,
+        "y": 46.86577181208054
+      },
+      {
+        "id": "word.1:a2",
+        "x": 132.89138255033558,
+        "y": 42.86577181208054
+      },
+      {
+        "id": "word.1:b2",
+        "x": 132.24037583892618,
+        "y": 40.375838926174495
+      },
+      {
+        "id": "word.1:a3",
+        "x": 132.24037583892618,
+        "y": 34.899328859060404
+      },
+      {
+        "id": "word.1:b3",
+        "x": 132.70346308724834,
+        "y": 32.805369127516784
+      },
+      {
+        "id": "word.1:a4",
+        "x": 134.55581208053692,
+        "y": 29.42281879194631
+      },
+      {
+        "id": "word.1:b4",
+        "x": 135.81755704697986,
+        "y": 28.067114093959734
+      },
+      {
+        "id": "word.1:a5",
+        "x": 139.0121879194631,
+        "y": 26.026845637583893
+      },
+      {
+        "id": "word.1:b5",
+        "x": 140.82426845637585,
+        "y": 25.24832214765101
+      },
+      {
+        "id": "word.1:a6",
+        "x": 144.87795973154363,
+        "y": 24.174496644295303
+      },
+      {
+        "id": "word.1:b6",
+        "x": 147.00547651006713,
+        "y": 23.798657718120808
+      },
+      {
+        "id": "word.1:a7",
+        "x": 151.8376912751678,
+        "y": 23.31543624161074
+      },
+      {
+        "id": "word.1:b7",
+        "x": 153.9383624161074,
+        "y": 23.06711409395973
+      },
+      {
+        "id": "word.1:a8",
+        "x": 157.1329932885906,
+        "y": 22.61073825503356
+      },
+      {
+        "id": "word.1:b8",
+        "x": 158.30077852348992,
+        "y": 22.24832214765101
+      },
+      {
+        "id": "word.1:a9",
+        "x": 159.77728859060403,
+        "y": 21.255033557046982
+      },
+      {
+        "id": "word.1:b9",
+        "x": 160.14641610738255,
+        "y": 20.52348993288591
+      },
+      {
+        "id": "word.1:a11",
+        "x": 160.14641610738255,
+        "y": 18.067114093959734
+      },
+      {
+        "id": "word.1:b11",
+        "x": 159.87795973154363,
+        "y": 16.97986577181208
+      },
+      {
+        "id": "word.1:a12",
+        "x": 158.80413422818793,
+        "y": 15.208053691275168
+      },
+      {
+        "id": "word.1:b12",
+        "x": 158.00547651006713,
+        "y": 14.530201342281877
+      },
+      {
+        "id": "word.1:a13",
+        "x": 155.8846711409396,
+        "y": 13.59060402684564
+      },
+      {
+        "id": "word.1:b13",
+        "x": 154.60279194630874,
+        "y": 13.355704697986582
+      },
+      {
+        "id": "word.1:a14",
+        "x": 151.54238926174497,
+        "y": 13.355704697986582
+      },
+      {
+        "id": "word.1:b14",
+        "x": 150.18668456375838,
+        "y": 13.59060402684564
+      },
+      {
+        "id": "word.1:a15",
+        "x": 147.87795973154363,
+        "y": 14.530201342281877
+      },
+      {
+        "id": "word.1:b15",
+        "x": 146.9383624161074,
+        "y": 15.154362416107382
+      },
+      {
+        "id": "word.1:a16",
+        "x": 145.4886979865772,
+        "y": 16.711409395973156
+      },
+      {
+        "id": "word.1:b16",
+        "x": 144.95178523489932,
+        "y": 17.583892617449663
+      },
+      {
+        "id": "word.1:a18",
+        "x": 134.30748993288591,
+        "y": 14.107382550335572
+      },
+      {
+        "id": "word.1:b18",
+        "x": 135.59608053691275,
+        "y": 11.87919463087249
+      },
+      {
+        "id": "word.1:a19",
+        "x": 139.19339597315437,
+        "y": 8.228187919463096
+      },
+      {
+        "id": "word.1:b19",
+        "x": 141.42829530201342,
+        "y": 6.832214765100673
+      },
+      {
+        "id": "word.1:a20",
+        "x": 146.77057718120807,
+        "y": 4.899328859060404
+      },
+      {
+        "id": "word.1:b20",
+        "x": 149.784,
+        "y": 4.4161073825503365
+      },
+      {
+        "id": "word.1:a21",
+        "x": 155.5558120805369,
+        "y": 4.4161073825503365
+      },
+      {
+        "id": "word.1:b21",
+        "x": 157.90480536912753,
+        "y": 4.704697986577187
+      },
+      {
+        "id": "word.1:a22",
+        "x": 162.46856375838925,
+        "y": 5.8590604026845625
+      },
+      {
+        "id": "word.1:b22",
+        "x": 164.51554362416107,
+        "y": 6.7516778523489975
+      },
+      {
+        "id": "word.1:a23",
+        "x": 168.1397046979866,
+        "y": 9.167785234899334
+      },
+      {
+        "id": "word.1:b23",
+        "x": 169.57594630872484,
+        "y": 10.744966442953022
+      },
+      {
+        "id": "word.1:a24",
+        "x": 171.69675167785235,
+        "y": 14.637583892617457
+      },
+      {
+        "id": "word.1:b24",
+        "x": 172.22695302013423,
+        "y": 16.966442953020135
+      },
+      {
+        "id": "word.1:a29",
+        "x": 159.66319463087248,
+        "y": 45.15436241610738
+      },
+      {
+        "id": "word.1:b29",
+        "x": 158.69675167785235,
+        "y": 46.38255033557047
+      },
+      {
+        "id": "word.1:a30",
+        "x": 156.280644295302,
+        "y": 48.50335570469799
+      },
+      {
+        "id": "word.1:b30",
+        "x": 154.82426845637585,
+        "y": 49.34228187919463
+      },
+      {
+        "id": "word.1:a31",
+        "x": 151.41487248322147,
+        "y": 50.577181208053695
+      },
+      {
+        "id": "word.1:b31",
+        "x": 149.44842953020134,
+        "y": 50.88590604026846
+      },
+      {
+        "id": "word.2:p0",
+        "x": 150.64306040268457,
+        "y": 42.38926174496645
+      },
+      {
+        "id": "word.2:p1",
+        "x": 155.65648322147652,
+        "y": 41.261744966442954
+      },
+      {
+        "id": "word.2:p2",
+        "x": 159.01889932885905,
+        "y": 38.20134228187919
+      },
+      {
+        "id": "word.2:p3",
+        "x": 160.22695302013423,
+        "y": 33.89261744966443
+      },
+      {
+        "id": "word.2:p4",
+        "x": 160.22695302013423,
+        "y": 29.02013422818792
+      },
+      {
+        "id": "word.2:p5",
+        "x": 158.61621476510066,
+        "y": 29.74496644295302
+      },
+      {
+        "id": "word.2:p6",
+        "x": 156.20010738255036,
+        "y": 30.308724832214768
+      },
+      {
+        "id": "word.2:p7",
+        "x": 153.5826577181208,
+        "y": 30.751677852348994
+      },
+      {
+        "id": "word.2:p8",
+        "x": 151.28735570469797,
+        "y": 31.073825503355707
+      },
+      {
+        "id": "word.2:p9",
+        "x": 147.3813154362416,
+        "y": 32.12080536912752
+      },
+      {
+        "id": "word.2:p10",
+        "x": 144.76386577181208,
+        "y": 34.033557046979865
+      },
+      {
+        "id": "word.2:p11",
+        "x": 143.8376912751678,
+        "y": 37.07382550335571
+      },
+      {
+        "id": "word.2:p12",
+        "x": 144.72359731543625,
+        "y": 39.993288590604024
+      },
+      {
+        "id": "word.2:p13",
+        "x": 147.1397046979866,
+        "y": 41.785234899328856
+      },
+      {
+        "id": "word.2:a0",
+        "x": 152.54910067114093,
+        "y": 42.38926174496645
+      },
+      {
+        "id": "word.2:b0",
+        "x": 154.22024161073824,
+        "y": 42.013422818791945
+      },
+      {
+        "id": "word.2:a1",
+        "x": 157.09272483221477,
+        "y": 40.51006711409396
+      },
+      {
+        "id": "word.2:b1",
+        "x": 158.21353020134228,
+        "y": 39.48993288590604
+      },
+      {
+        "id": "word.2:a2",
+        "x": 159.82426845637585,
+        "y": 36.91275167785235
+      },
+      {
+        "id": "word.2:b2",
+        "x": 160.22695302013423,
+        "y": 35.47651006711409
+      },
+      {
+        "id": "word.2:a4",
+        "x": 159.87795973154363,
+        "y": 29.288590604026844
+      },
+      {
+        "id": "word.2:b4",
+        "x": 159.34104697986578,
+        "y": 29.53020134228188
+      },
+      {
+        "id": "word.2:a5",
+        "x": 157.89138255033558,
+        "y": 29.959731543624162
+      },
+      {
+        "id": "word.2:b5",
+        "x": 157.08601342281878,
+        "y": 30.14765100671141
+      },
+      {
+        "id": "word.2:a6",
+        "x": 155.31420134228188,
+        "y": 30.469798657718123
+      },
+      {
+        "id": "word.2:b6",
+        "x": 154.44171812080538,
+        "y": 30.617449664429532
+      },
+      {
+        "id": "word.2:a7",
+        "x": 152.72359731543622,
+        "y": 30.885906040268456
+      },
+      {
+        "id": "word.2:b7",
+        "x": 151.9584966442953,
+        "y": 30.993288590604028
+      },
+      {
+        "id": "word.2:a8",
+        "x": 149.8108456375839,
+        "y": 31.288590604026847
+      },
+      {
+        "id": "word.2:b8",
+        "x": 148.5088322147651,
+        "y": 31.63758389261745
+      },
+      {
+        "id": "word.2:a9",
+        "x": 146.2537986577181,
+        "y": 32.604026845637584
+      },
+      {
+        "id": "word.2:b9",
+        "x": 145.3813154362416,
+        "y": 33.241610738255034
+      },
+      {
+        "id": "word.2:a10",
+        "x": 144.14641610738255,
+        "y": 34.8255033557047
+      },
+      {
+        "id": "word.2:b10",
+        "x": 143.8376912751678,
+        "y": 35.83892617449664
+      },
+      {
+        "id": "word.2:a11",
+        "x": 143.8376912751678,
+        "y": 38.22818791946309
+      },
+      {
+        "id": "word.2:b11",
+        "x": 144.1329932885906,
+        "y": 39.20134228187919
+      },
+      {
+        "id": "word.2:a12",
+        "x": 145.31420134228188,
+        "y": 40.785234899328856
+      },
+      {
+        "id": "word.2:b12",
+        "x": 146.11957046979865,
+        "y": 41.38255033557047
+      },
+      {
+        "id": "word.2:a13",
+        "x": 148.1598389261745,
+        "y": 42.18791946308725
+      },
+      {
+        "id": "word.2:b13",
+        "x": 149.32762416107383,
+        "y": 42.38926174496645
+      },
+      {
+        "id": "word.3:p0",
+        "x": 193.13175838926173,
+        "y": 23.946308724832218
+      },
+      {
+        "id": "word.3:p1",
+        "x": 193.13175838926173,
+        "y": 50
+      },
+      {
+        "id": "word.3:p2",
+        "x": 181.05122147651008,
+        "y": 50
+      },
+      {
+        "id": "word.3:p3",
+        "x": 181.05122147651008,
+        "y": 4.9798657718120865
+      },
+      {
+        "id": "word.3:p4",
+        "x": 192.4471946308725,
+        "y": 4.9798657718120865
+      },
+      {
+        "id": "word.3:p5",
+        "x": 192.613957892664,
+        "y": 14.285255779778325
+      },
+      {
+        "id": "word.3:p6",
+        "x": 197.29954362416106,
+        "y": 7.496644295302019
+      },
+      {
+        "id": "word.3:p7",
+        "x": 206.6216912751678,
+        "y": 4.4161073825503365
+      },
+      {
+        "id": "word.3:p8",
+        "x": 214.77605369127517,
+        "y": 6.449664429530202
+      },
+      {
+        "id": "word.3:p9",
+        "x": 220.1720268456376,
+        "y": 12.28859060402685
+      },
+      {
+        "id": "word.3:p10",
+        "x": 222.08477852348994,
+        "y": 21.369127516778526
+      },
+      {
+        "id": "word.3:p11",
+        "x": 222.08477852348994,
+        "y": 50
+      },
+      {
+        "id": "word.3:p12",
+        "x": 210.00424161073826,
+        "y": 50
+      },
+      {
+        "id": "word.3:p13",
+        "x": 210.00424161073826,
+        "y": 23.46308724832215
+      },
+      {
+        "id": "word.3:p14",
+        "x": 207.8498791946309,
+        "y": 16.899328859060404
+      },
+      {
+        "id": "word.3:p15",
+        "x": 201.8700134228188,
+        "y": 14.523489932885909
+      },
+      {
+        "id": "word.3:p16",
+        "x": 197.33981208053692,
+        "y": 15.63087248322148
+      },
+      {
+        "id": "word.3:p17",
+        "x": 194.23914093959732,
+        "y": 18.832214765100673
+      },
+      {
+        "id": "word.3:a5",
+        "x": 193.76349728815393,
+        "y": 11.446946170599546
+      },
+      {
+        "id": "word.3:b5",
+        "x": 195.32535919864858,
+        "y": 9.184075675768
+      },
+      {
+        "id": "word.3:a6",
+        "x": 199.70222818791947,
+        "y": 5.442953020134233
+      },
+      {
+        "id": "word.3:b6",
+        "x": 202.80961073825503,
+        "y": 4.4161073825503365
+      },
+      {
+        "id": "word.3:a7",
+        "x": 209.73578523489934,
+        "y": 4.4161073825503365
+      },
+      {
+        "id": "word.3:b7",
+        "x": 212.45390604026846,
+        "y": 5.093959731543627
+      },
+      {
+        "id": "word.3:a8",
+        "x": 217.0982013422819,
+        "y": 7.805369127516784
+      },
+      {
+        "id": "word.3:b8",
+        "x": 218.89685906040268,
+        "y": 9.751677852348998
+      },
+      {
+        "id": "word.3:a9",
+        "x": 221.44719463087247,
+        "y": 14.825503355704697
+      },
+      {
+        "id": "word.3:b9",
+        "x": 222.08477852348994,
+        "y": 17.852348993288594
+      },
+      {
+        "id": "word.3:a13",
+        "x": 210.00424161073826,
+        "y": 20.671140939597315
+      },
+      {
+        "id": "word.3:b13",
+        "x": 209.28612080536914,
+        "y": 18.48322147651007
+      },
+      {
+        "id": "word.3:a14",
+        "x": 206.41363758389264,
+        "y": 15.31543624161074
+      },
+      {
+        "id": "word.3:b14",
+        "x": 204.4203489932886,
+        "y": 14.523489932885909
+      },
+      {
+        "id": "word.3:a15",
+        "x": 200.17873825503358,
+        "y": 14.523489932885909
+      },
+      {
+        "id": "word.3:b15",
+        "x": 198.6686711409396,
+        "y": 14.892617449664428
+      },
+      {
+        "id": "word.3:a16",
+        "x": 196.01095302013422,
+        "y": 16.369127516778526
+      },
+      {
+        "id": "word.3:b16",
+        "x": 194.97739597315436,
+        "y": 17.436241610738257
+      },
+      {
+        "id": "word.3:a17",
+        "x": 193.50088590604028,
+        "y": 20.22818791946309
+      },
+      {
+        "id": "word.3:b17",
+        "x": 193.13175838926173,
+        "y": 21.93288590604027
+      },
+      {
+        "id": "word.4:p0",
+        "x": 247.33857718120805,
+        "y": 50.76510067114094
+      },
+      {
+        "id": "word.4:p1",
+        "x": 238.01642953020135,
+        "y": 48.08724832214765
+      },
+      {
+        "id": "word.4:p2",
+        "x": 231.4325369127517,
+        "y": 40.23489932885906
+      },
+      {
+        "id": "word.4:p3",
+        "x": 229.01642953020135,
+        "y": 27.57046979865772
+      },
+      {
+        "id": "word.4:p4",
+        "x": 231.51307382550337,
+        "y": 14.724832214765101
+      },
+      {
+        "id": "word.4:p5",
+        "x": 238.15736912751677,
+        "y": 6.993288590604031
+      },
+      {
+        "id": "word.4:p6",
+        "x": 247.29830872483222,
+        "y": 4.4161073825503365
+      },
+      {
+        "id": "word.4:p7",
+        "x": 253.66072483221475,
+        "y": 5.704697986577187
+      },
+      {
+        "id": "word.4:p8",
+        "x": 257.76810738255034,
+        "y": 8.885906040268459
+      },
+      {
+        "id": "word.4:p9",
+        "x": 260.103677852349,
+        "y": 12.550335570469798
+      },
+      {
+        "id": "word.4:p10",
+        "x": 260.5063624161074,
+        "y": 12.550335570469798
+      },
+      {
+        "id": "word.4:p11",
+        "x": 260.5063624161074,
+        "y": -9.999999999999993
+      },
+      {
+        "id": "word.4:p12",
+        "x": 272.5868993288591,
+        "y": -9.999999999999993
+      },
+      {
+        "id": "word.4:p13",
+        "x": 272.5868993288591,
+        "y": 50
+      },
+      {
+        "id": "word.4:p14",
+        "x": 260.70770469798657,
+        "y": 50
+      },
+      {
+        "id": "word.4:p15",
+        "x": 260.70770469798657,
+        "y": 42.79194630872483
+      },
+      {
+        "id": "word.4:p16",
+        "x": 260.103677852349,
+        "y": 42.79194630872483
+      },
+      {
+        "id": "word.4:p17",
+        "x": 257.70770469798657,
+        "y": 46.43624161073826
+      },
+      {
+        "id": "word.4:p18",
+        "x": 253.5801879194631,
+        "y": 49.51677852348993
+      },
+      {
+        "id": "word.4:a0",
+        "x": 243.9023355704698,
+        "y": 50.76510067114094
+      },
+      {
+        "id": "word.4:b0",
+        "x": 240.79495302013422,
+        "y": 49.87248322147651
+      },
+      {
+        "id": "word.4:a1",
+        "x": 235.23790604026846,
+        "y": 46.302013422818796
+      },
+      {
+        "id": "word.4:b1",
+        "x": 233.04327516778523,
+        "y": 43.68456375838926
+      },
+      {
+        "id": "word.4:a2",
+        "x": 229.82179865771812,
+        "y": 36.78523489932886
+      },
+      {
+        "id": "word.4:b2",
+        "x": 229.01642953020135,
+        "y": 32.56375838926175
+      },
+      {
+        "id": "word.4:a3",
+        "x": 229.01642953020135,
+        "y": 22.44295302013423
+      },
+      {
+        "id": "word.4:b3",
+        "x": 229.84864429530202,
+        "y": 18.161073825503358
+      },
+      {
+        "id": "word.4:a4",
+        "x": 233.1775033557047,
+        "y": 11.288590604026844
+      },
+      {
+        "id": "word.4:b4",
+        "x": 235.39226845637583,
+        "y": 8.711409395973163
+      },
+      {
+        "id": "word.4:a5",
+        "x": 240.92246979865772,
+        "y": 5.275167785234899
+      },
+      {
+        "id": "word.4:b5",
+        "x": 243.96944966442953,
+        "y": 4.4161073825503365
+      },
+      {
+        "id": "word.4:a6",
+        "x": 249.84864429530202,
+        "y": 4.4161073825503365
+      },
+      {
+        "id": "word.4:b6",
+        "x": 251.96944966442953,
+        "y": 4.845637583892625
+      },
+      {
+        "id": "word.4:a7",
+        "x": 255.352,
+        "y": 6.563758389261743
+      },
+      {
+        "id": "word.4:b7",
+        "x": 256.72112751677855,
+        "y": 7.624161073825512
+      },
+      {
+        "id": "word.4:a8",
+        "x": 258.81508724832213,
+        "y": 10.147651006711413
+      },
+      {
+        "id": "word.4:b8",
+        "x": 259.59361073825505,
+        "y": 11.369127516778526
+      },
+      {
+        "id": "word.4:a16",
+        "x": 259.5667651006711,
+        "y": 44
+      },
+      {
+        "id": "word.4:b16",
+        "x": 258.76810738255034,
+        "y": 45.214765100671144
+      },
+      {
+        "id": "word.4:a17",
+        "x": 256.6473020134228,
+        "y": 47.65771812080537
+      },
+      {
+        "id": "word.4:b17",
+        "x": 255.27146308724832,
+        "y": 48.68456375838926
+      },
+      {
+        "id": "word.4:a18",
+        "x": 251.88891275167785,
+        "y": 50.348993288590606
+      },
+      {
+        "id": "word.4:b18",
+        "x": 249.80837583892617,
+        "y": 50.76510067114094
+      },
+      {
+        "id": "word.5:p0",
+        "x": 251.08354362416108,
+        "y": 41.060402684563755
+      },
+      {
+        "id": "word.5:p1",
+        "x": 256.31844295302017,
+        "y": 39.369127516778526
+      },
+      {
+        "id": "word.5:p2",
+        "x": 259.6204563758389,
+        "y": 34.63758389261745
+      },
+      {
+        "id": "word.5:p3",
+        "x": 260.7479731543624,
+        "y": 27.53020134228188
+      },
+      {
+        "id": "word.5:p4",
+        "x": 259.64059060402684,
+        "y": 20.42281879194631
+      },
+      {
+        "id": "word.5:p5",
+        "x": 256.35871140939594,
+        "y": 15.751677852348998
+      },
+      {
+        "id": "word.5:p6",
+        "x": 251.08354362416108,
+        "y": 14.080536912751683
+      },
+      {
+        "id": "word.5:p7",
+        "x": 245.74797315436243,
+        "y": 15.812080536912752
+      },
+      {
+        "id": "word.5:p8",
+        "x": 242.50636241610738,
+        "y": 20.563758389261746
+      },
+      {
+        "id": "word.5:p9",
+        "x": 241.41911409395973,
+        "y": 27.53020134228188
+      },
+      {
+        "id": "word.5:p10",
+        "x": 242.5264966442953,
+        "y": 34.53691275167785
+      },
+      {
+        "id": "word.5:p11",
+        "x": 245.78824161073825,
+        "y": 39.328859060402685
+      },
+      {
+        "id": "word.5:a0",
+        "x": 253.1238120805369,
+        "y": 41.060402684563755
+      },
+      {
+        "id": "word.5:b0",
+        "x": 254.86877852348994,
+        "y": 40.49664429530201
+      },
+      {
+        "id": "word.5:a1",
+        "x": 257.76810738255034,
+        "y": 38.241610738255034
+      },
+      {
+        "id": "word.5:b1",
+        "x": 258.86877852348994,
+        "y": 36.664429530201346
+      },
+      {
+        "id": "word.5:a2",
+        "x": 260.3721342281879,
+        "y": 32.61073825503356
+      },
+      {
+        "id": "word.5:b2",
+        "x": 260.7479731543624,
+        "y": 30.241610738255034
+      },
+      {
+        "id": "word.5:a3",
+        "x": 260.7479731543624,
+        "y": 24.791946308724835
+      },
+      {
+        "id": "word.5:b3",
+        "x": 260.37884563758394,
+        "y": 22.42281879194631
+      },
+      {
+        "id": "word.5:a4",
+        "x": 258.9023355704698,
+        "y": 18.422818791946312
+      },
+      {
+        "id": "word.5:b4",
+        "x": 257.80837583892617,
+        "y": 16.86577181208054
+      },
+      {
+        "id": "word.5:a5",
+        "x": 254.90904697986576,
+        "y": 14.637583892617457
+      },
+      {
+        "id": "word.5:b5",
+        "x": 253.1506577181208,
+        "y": 14.080536912751683
+      },
+      {
+        "id": "word.5:a6",
+        "x": 248.96273825503354,
+        "y": 14.080536912751683
+      },
+      {
+        "id": "word.5:b6",
+        "x": 247.18421476510068,
+        "y": 14.65771812080537
+      },
+      {
+        "id": "word.5:a7",
+        "x": 244.31173154362415,
+        "y": 16.966442953020135
+      },
+      {
+        "id": "word.5:b7",
+        "x": 243.23119463087247,
+        "y": 18.5503355704698
+      },
+      {
+        "id": "word.5:a8",
+        "x": 241.7815302013423,
+        "y": 22.577181208053695
+      },
+      {
+        "id": "word.5:b8",
+        "x": 241.41911409395973,
+        "y": 24.899328859060404
+      },
+      {
+        "id": "word.5:a9",
+        "x": 241.41911409395973,
+        "y": 30.161073825503355
+      },
+      {
+        "id": "word.5:b9",
+        "x": 241.78824161073825,
+        "y": 32.49664429530201
+      },
+      {
+        "id": "word.5:a10",
+        "x": 243.26475167785233,
+        "y": 36.577181208053695
+      },
+      {
+        "id": "word.5:b10",
+        "x": 244.352,
+        "y": 38.1744966442953
+      },
+      {
+        "id": "word.5:a11",
+        "x": 247.2244832214765,
+        "y": 40.48322147651007
+      },
+      {
+        "id": "word.5:b11",
+        "x": 248.98958389261745,
+        "y": 41.060402684563755
+      },
+      {
+        "id": "word.6:p0",
+        "x": 301.7467382550335,
+        "y": 50.88590604026846
+      },
+      {
+        "id": "word.6:p1",
+        "x": 289.86754362416104,
+        "y": 48.06711409395973
+      },
+      {
+        "id": "word.6:p2",
+        "x": 282.19640268456374,
+        "y": 40.053691275167786
+      },
+      {
+        "id": "word.6:p3",
+        "x": 279.51855033557047,
+        "y": 27.731543624161077
+      },
+      {
+        "id": "word.6:p4",
+        "x": 282.17626845637585,
+        "y": 15.530201342281885
+      },
+      {
+        "id": "word.6:p5",
+        "x": 289.70646979865774,
+        "y": 7.355704697986582
+      },
+      {
+        "id": "word.6:p6",
+        "x": 301.14271140939593,
+        "y": 4.4161073825503365
+      },
+      {
+        "id": "word.6:p7",
+        "x": 309.39774496644293,
+        "y": 5.825503355704704
+      },
+      {
+        "id": "word.6:p8",
+        "x": 316.12257718120804,
+        "y": 10.073825503355707
+      },
+      {
+        "id": "word.6:p9",
+        "x": 320.6527785234899,
+        "y": 17.18120805369128
+      },
+      {
+        "id": "word.6:p10",
+        "x": 322.28365100671135,
+        "y": 27.24832214765101
+      },
+      {
+        "id": "word.6:p11",
+        "x": 322.28365100671135,
+        "y": 30.630872483221477
+      },
+      {
+        "id": "word.6:p12",
+        "x": 291.48989540284526,
+        "y": 30.630872483221477
+      },
+      {
+        "id": "word.6:p13",
+        "x": 292.7870067114094,
+        "y": 36.46979865771812
+      },
+      {
+        "id": "word.6:p14",
+        "x": 296.45143624161074,
+        "y": 40.45637583892618
+      },
+      {
+        "id": "word.6:p15",
+        "x": 301.9480805369127,
+        "y": 41.785234899328856
+      },
+      {
+        "id": "word.6:p16",
+        "x": 305.81385234899324,
+        "y": 41.18120805369128
+      },
+      {
+        "id": "word.6:p17",
+        "x": 308.77358389261747,
+        "y": 39.38926174496645
+      },
+      {
+        "id": "word.6:p18",
+        "x": 310.64606711409397,
+        "y": 36.46979865771812
+      },
+      {
+        "id": "word.6:p19",
+        "x": 321.5990872483221,
+        "y": 38.52348993288591
+      },
+      {
+        "id": "word.6:p20",
+        "x": 317.81385234899324,
+        "y": 45.02684563758389
+      },
+      {
+        "id": "word.6:p21",
+        "x": 311.06888590604024,
+        "y": 49.355704697986575
+      },
+      {
+        "id": "word.6:a0",
+        "x": 297.1561342281879,
+        "y": 50.88590604026846
+      },
+      {
+        "id": "word.6:b0",
+        "x": 293.19640268456374,
+        "y": 49.946308724832214
+      },
+      {
+        "id": "word.6:a1",
+        "x": 286.53868456375835,
+        "y": 46.18791946308725
+      },
+      {
+        "id": "word.6:b1",
+        "x": 283.9816375838926,
+        "y": 43.51677852348993
+      },
+      {
+        "id": "word.6:a2",
+        "x": 280.41116778523485,
+        "y": 36.59060402684564
+      },
+      {
+        "id": "word.6:b2",
+        "x": 279.51855033557047,
+        "y": 32.48322147651007
+      },
+      {
+        "id": "word.6:a3",
+        "x": 279.51855033557047,
+        "y": 23.08724832214765
+      },
+      {
+        "id": "word.6:b3",
+        "x": 280.4044563758389,
+        "y": 19.02013422818792
+      },
+      {
+        "id": "word.6:a4",
+        "x": 283.9480805369127,
+        "y": 12.040268456375841
+      },
+      {
+        "id": "word.6:b4",
+        "x": 286.4581476510067,
+        "y": 9.31543624161074
+      },
+      {
+        "id": "word.6:a5",
+        "x": 292.9547919463087,
+        "y": 5.395973154362416
+      },
+      {
+        "id": "word.6:b5",
+        "x": 296.7668724832215,
+        "y": 4.4161073825503365
+      },
+      {
+        "id": "word.6:a6",
+        "x": 304.09573154362414,
+        "y": 4.4161073825503365
+      },
+      {
+        "id": "word.6:b6",
+        "x": 306.84740939597316,
+        "y": 4.885906040268459
+      },
+      {
+        "id": "word.6:a7",
+        "x": 311.9480805369127,
+        "y": 6.765100671140942
+      },
+      {
+        "id": "word.6:b7",
+        "x": 314.1896912751678,
+        "y": 8.181208053691279
+      },
+      {
+        "id": "word.6:a8",
+        "x": 318.0554630872483,
+        "y": 11.966442953020135
+      },
+      {
+        "id": "word.6:b8",
+        "x": 319.5655302013423,
+        "y": 14.335570469798661
+      },
+      {
+        "id": "word.6:a9",
+        "x": 321.74002684563754,
+        "y": 20.026845637583893
+      },
+      {
+        "id": "word.6:b9",
+        "x": 322.28365100671135,
+        "y": 23.38255033557047
+      },
+      {
+        "id": "word.6:a12",
+        "x": 291.56434228471915,
+        "y": 32.918585213707175
+      },
+      {
+        "id": "word.6:b12",
+        "x": 291.9967127209055,
+        "y": 34.86489393854101
+      },
+      {
+        "id": "word.6:a13",
+        "x": 293.6594899328859,
+        "y": 38.241610738255034
+      },
+      {
+        "id": "word.6:b13",
+        "x": 294.88096644295297,
+        "y": 39.57046979865772
+      },
+      {
+        "id": "word.6:a14",
+        "x": 298.02190604026845,
+        "y": 41.34228187919463
+      },
+      {
+        "id": "word.6:b14",
+        "x": 299.8541208053691,
+        "y": 41.785234899328856
+      },
+      {
+        "id": "word.6:a15",
+        "x": 303.3708993288591,
+        "y": 41.785234899328856
+      },
+      {
+        "id": "word.6:b15",
+        "x": 304.6594899328859,
+        "y": 41.58389261744966
+      },
+      {
+        "id": "word.6:a16",
+        "x": 306.9682147651007,
+        "y": 40.77852348993289
+      },
+      {
+        "id": "word.6:b16",
+        "x": 307.9547919463087,
+        "y": 40.18120805369128
+      },
+      {
+        "id": "word.6:a17",
+        "x": 309.59237583892616,
+        "y": 38.59731543624161
+      },
+      {
+        "id": "word.6:b17",
+        "x": 310.2165369127516,
+        "y": 37.624161073825505
+      },
+      {
+        "id": "word.6:a19",
+        "x": 320.874255033557,
+        "y": 40.993288590604024
+      },
+      {
+        "id": "word.6:b19",
+        "x": 319.61251006711404,
+        "y": 43.16107382550336
+      },
+      {
+        "id": "word.6:a20",
+        "x": 316.01519463087243,
+        "y": 46.89261744966443
+      },
+      {
+        "id": "word.6:b20",
+        "x": 313.7668724832215,
+        "y": 48.33557046979866
+      },
+      {
+        "id": "word.6:a21",
+        "x": 308.3708993288591,
+        "y": 50.375838926174495
+      },
+      {
+        "id": "word.6:b21",
+        "x": 305.26351677852347,
+        "y": 50.88590604026846
+      },
+      {
+        "id": "word.7:p0",
+        "x": 291.54354561542317,
+        "y": 23.06040268456376
+      },
+      {
+        "id": "word.7:p1",
+        "x": 310.63126049549066,
+        "y": 23.06040268456376
+      },
+      {
+        "id": "word.7:p2",
+        "x": 309.6594899328859,
+        "y": 18.97315436241611
+      },
+      {
+        "id": "word.7:p3",
+        "x": 306.4782818791946,
+        "y": 14.946308724832214
+      },
+      {
+        "id": "word.7:p4",
+        "x": 301.26351677852347,
+        "y": 13.516778523489933
+      },
+      {
+        "id": "word.7:p5",
+        "x": 295.9279463087248,
+        "y": 14.966442953020135
+      },
+      {
+        "id": "word.7:p6",
+        "x": 292.6057986577181,
+        "y": 18.89261744966443
+      },
+      {
+        "id": "word.7:a1",
+        "x": 310.48217559243426,
+        "y": 21.54953869413345
+      },
+      {
+        "id": "word.7:b1",
+        "x": 310.15825207156604,
+        "y": 20.187122586750828
+      },
+      {
+        "id": "word.7:a2",
+        "x": 308.9480805369127,
+        "y": 17.241610738255034
+      },
+      {
+        "id": "word.7:b2",
+        "x": 307.887677852349,
+        "y": 15.899328859060404
+      },
+      {
+        "id": "word.7:a3",
+        "x": 305.06888590604024,
+        "y": 13.993288590604031
+      },
+      {
+        "id": "word.7:b3",
+        "x": 303.3306308724832,
+        "y": 13.516778523489933
+      },
+      {
+        "id": "word.7:a4",
+        "x": 299.1695570469799,
+        "y": 13.516778523489933
+      },
+      {
+        "id": "word.7:b4",
+        "x": 297.39103355704697,
+        "y": 14
+      },
+      {
+        "id": "word.7:a5",
+        "x": 294.46485906040266,
+        "y": 15.93288590604027
+      },
+      {
+        "id": "word.7:b5",
+        "x": 293.3574765100671,
+        "y": 17.241610738255034
+      },
+      {
+        "id": "word.7:a6",
+        "x": 292.03496568380524,
+        "y": 20.146411303080132
+      },
+      {
+        "id": "word.7:b6",
+        "x": 291.6808813363738,
+        "y": 21.535673048046664
+      },
+      {
+        "id": "word.8:p0",
+        "x": 329.0542281879194,
+        "y": 50
+      },
+      {
+        "id": "word.8:p1",
+        "x": 329.0542281879194,
+        "y": 4.9798657718120865
+      },
+      {
+        "id": "word.8:p2",
+        "x": 340.24885906040265,
+        "y": 4.9798657718120865
+      },
+      {
+        "id": "word.8:p3",
+        "x": 340.7206456926166,
+        "y": 13.723644688843365
+      },
+      {
+        "id": "word.8:p4",
+        "x": 343.04751677852346,
+        "y": 9.409395973154368
+      },
+      {
+        "id": "word.8:p5",
+        "x": 347.8193288590604,
+        "y": 5.543624161073829
+      },
+      {
+        "id": "word.8:p6",
+        "x": 353.57771812080534,
+        "y": 4.29530201342282
+      },
+      {
+        "id": "word.8:p7",
+        "x": 361.43006711409396,
+        "y": 7.375838926174502
+      },
+      {
+        "id": "word.8:p8",
+        "x": 365.16236670021897,
+        "y": 14.35557593447379
+      },
+      {
+        "id": "word.8:p9",
+        "x": 367.6918120805369,
+        "y": 9.791946308724832
+      },
+      {
+        "id": "word.8:p10",
+        "x": 373.08778523489934,
+        "y": 5.644295302013425
+      },
+      {
+        "id": "word.8:p11",
+        "x": 379.63140939597315,
+        "y": 4.29530201342282
+      },
+      {
+        "id": "word.8:p12",
+        "x": 387.0206711409396,
+        "y": 6.107382550335572
+      },
+      {
+        "id": "word.8:p13",
+        "x": 392.1347651006712,
+        "y": 11.322147651006716
+      },
+      {
+        "id": "word.8:p14",
+        "x": 394.0072483221477,
+        "y": 19.637583892617453
+      },
+      {
+        "id": "word.8:p15",
+        "x": 394.0072483221477,
+        "y": 50
+      },
+      {
+        "id": "word.8:p16",
+        "x": 381.9267114093959,
+        "y": 50
+      },
+      {
+        "id": "word.8:p17",
+        "x": 381.9267114093959,
+        "y": 21.93288590604027
+      },
+      {
+        "id": "word.8:p18",
+        "x": 379.8528859060402,
+        "y": 16.255033557046985
+      },
+      {
+        "id": "word.8:p19",
+        "x": 374.75892617449665,
+        "y": 14.402684563758392
+      },
+      {
+        "id": "word.8:p20",
+        "x": 370.83275167785234,
+        "y": 15.389261744966447
+      },
+      {
+        "id": "word.8:p21",
+        "x": 368.2555704697986,
+        "y": 18.14765100671141
+      },
+      {
+        "id": "word.8:p22",
+        "x": 367.3495302013423,
+        "y": 22.29530201342282
+      },
+      {
+        "id": "word.8:p23",
+        "x": 367.3495302013423,
+        "y": 50
+      },
+      {
+        "id": "word.8:p24",
+        "x": 355.67167785234903,
+        "y": 50
+      },
+      {
+        "id": "word.8:p25",
+        "x": 355.67167785234903,
+        "y": 21.61073825503356
+      },
+      {
+        "id": "word.8:p26",
+        "x": 353.71865771812077,
+        "y": 16.35570469798658
+      },
+      {
+        "id": "word.8:p27",
+        "x": 348.66496644295296,
+        "y": 14.402684563758392
+      },
+      {
+        "id": "word.8:p28",
+        "x": 344.8193288590604,
+        "y": 15.369127516778526
+      },
+      {
+        "id": "word.8:p29",
+        "x": 342.12134228187915,
+        "y": 18.20805369127517
+      },
+      {
+        "id": "word.8:p30",
+        "x": 341.1347651006712,
+        "y": 22.778523489932887
+      },
+      {
+        "id": "word.8:p31",
+        "x": 341.1347651006712,
+        "y": 50
+      },
+      {
+        "id": "word.8:a3",
+        "x": 341.3413249653871,
+        "y": 12.045239822135805
+      },
+      {
+        "id": "word.8:b3",
+        "x": 342.1169486606876,
+        "y": 10.607156916903449
+      },
+      {
+        "id": "word.8:a4",
+        "x": 344.4032214765101,
+        "y": 7.664429530201346
+      },
+      {
+        "id": "word.8:b4",
+        "x": 345.99382550335565,
+        "y": 6.375838926174502
+      },
+      {
+        "id": "word.8:a5",
+        "x": 349.6448322147651,
+        "y": 4.711409395973156
+      },
+      {
+        "id": "word.8:b5",
+        "x": 351.5642953020134,
+        "y": 4.29530201342282
+      },
+      {
+        "id": "word.8:a6",
+        "x": 356.8260402684564,
+        "y": 4.29530201342282
+      },
+      {
+        "id": "word.8:b6",
+        "x": 359.4434899328859,
+        "y": 5.322147651006716
+      },
+      {
+        "id": "word.8:a7",
+        "x": 363.00188703764536,
+        "y": 9.000760874170183
+      },
+      {
+        "id": "word.8:b7",
+        "x": 364.24598689968707,
+        "y": 11.327339876936612
+      },
+      {
+        "id": "word.8:a8",
+        "x": 365.8055359335136,
+        "y": 12.596295551076082
+      },
+      {
+        "id": "word.8:b8",
+        "x": 366.64868439360794,
+        "y": 11.075085675832177
+      },
+      {
+        "id": "word.8:a9",
+        "x": 369.2085906040269,
+        "y": 7.9261744966443
+      },
+      {
+        "id": "word.8:b9",
+        "x": 371.0072483221477,
+        "y": 6.543624161073822
+      },
+      {
+        "id": "word.8:a10",
+        "x": 375.168322147651,
+        "y": 4.744966442953029
+      },
+      {
+        "id": "word.8:b10",
+        "x": 377.3495302013423,
+        "y": 4.29530201342282
+      },
+      {
+        "id": "word.8:a11",
+        "x": 382.39651006711404,
+        "y": 4.29530201342282
+      },
+      {
+        "id": "word.8:b11",
+        "x": 384.8595973154362,
+        "y": 4.899328859060404
+      },
+      {
+        "id": "word.8:a12",
+        "x": 389.1817449664429,
+        "y": 7.31543624161074
+      },
+      {
+        "id": "word.8:b12",
+        "x": 390.88644295302015,
+        "y": 9.053691275167786
+      },
+      {
+        "id": "word.8:a13",
+        "x": 393.3830872483221,
+        "y": 13.59060402684564
+      },
+      {
+        "id": "word.8:b13",
+        "x": 394.0072483221477,
+        "y": 16.36241610738255
+      },
+      {
+        "id": "word.8:a17",
+        "x": 381.9267114093959,
+        "y": 19.38255033557047
+      },
+      {
+        "id": "word.8:b17",
+        "x": 381.2354362416107,
+        "y": 17.489932885906043
+      },
+      {
+        "id": "word.8:a18",
+        "x": 378.47033557046984,
+        "y": 15.02013422818792
+      },
+      {
+        "id": "word.8:b18",
+        "x": 376.7723489932886,
+        "y": 14.402684563758392
+      },
+      {
+        "id": "word.8:a19",
+        "x": 373.2555704697986,
+        "y": 14.402684563758392
+      },
+      {
+        "id": "word.8:b19",
+        "x": 371.9468456375839,
+        "y": 14.731543624161077
+      },
+      {
+        "id": "word.8:a20",
+        "x": 369.71865771812077,
+        "y": 16.046979865771817
+      },
+      {
+        "id": "word.8:b20",
+        "x": 368.8595973154362,
+        "y": 16.966442953020135
+      },
+      {
+        "id": "word.8:a21",
+        "x": 367.65154362416104,
+        "y": 19.32885906040269
+      },
+      {
+        "id": "word.8:b21",
+        "x": 367.3495302013423,
+        "y": 20.711409395973156
+      },
+      {
+        "id": "word.8:a25",
+        "x": 355.67167785234903,
+        "y": 19.409395973154364
+      },
+      {
+        "id": "word.8:b25",
+        "x": 355.0206711409396,
+        "y": 17.65771812080537
+      },
+      {
+        "id": "word.8:a26",
+        "x": 352.41664429530204,
+        "y": 15.053691275167786
+      },
+      {
+        "id": "word.8:b26",
+        "x": 350.7320805369127,
+        "y": 14.402684563758392
+      },
+      {
+        "id": "word.8:a27",
+        "x": 347.2421476510067,
+        "y": 14.402684563758392
+      },
+      {
+        "id": "word.8:b27",
+        "x": 345.96026845637584,
+        "y": 14.724832214765101
+      },
+      {
+        "id": "word.8:a28",
+        "x": 343.678389261745,
+        "y": 16.013422818791952
+      },
+      {
+        "id": "word.8:b28",
+        "x": 342.77906040268454,
+        "y": 16.959731543624166
+      },
+      {
+        "id": "word.8:a29",
+        "x": 341.46362416107377,
+        "y": 19.456375838926178
+      },
+      {
+        "id": "word.8:b29",
+        "x": 341.1347651006712,
+        "y": 20.979865771812083
+      }
+    ],
+    "constraints": [],
+    "dimensions": [],
+    "entities": [
+      {
+        "id": "wheel1",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "label": "Wheel",
+        "kind": "circle",
+        "centerPointId": "wheel1:c",
+        "radius": 30
+      },
+      {
+        "id": "wheel2",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "label": "Same wheel",
+        "kind": "circle",
+        "centerPointId": "wheel2:c",
+        "radius": 30
+      },
+      {
+        "id": "bar1",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "label": "First rider",
+        "kind": "line",
+        "startPointId": "bar1:p0",
+        "endPointId": "bar1:p1"
+      },
+      {
+        "id": "bar1:1",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "label": "First rider",
+        "kind": "line",
+        "startPointId": "bar1:p1",
+        "endPointId": "bar1:p2"
+      },
+      {
+        "id": "bar1:2",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "label": "First rider",
+        "kind": "line",
+        "startPointId": "bar1:p2",
+        "endPointId": "bar1:p3"
+      },
+      {
+        "id": "bar1:3",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "label": "First rider",
+        "kind": "line",
+        "startPointId": "bar1:p3",
+        "endPointId": "bar1:p0"
+      },
+      {
+        "id": "corner1",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "label": "corner1",
+        "kind": "line",
+        "startPointId": "corner1:p0",
+        "endPointId": "corner1:p1"
+      },
+      {
+        "id": "corner1:1",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "label": "corner1",
+        "kind": "line",
+        "startPointId": "corner1:p1",
+        "endPointId": "corner1:p2"
+      },
+      {
+        "id": "corner1:2",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "label": "corner1",
+        "kind": "line",
+        "startPointId": "corner1:p2",
+        "endPointId": "corner1:p3"
+      },
+      {
+        "id": "corner1:3",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "label": "corner1",
+        "kind": "line",
+        "startPointId": "corner1:p3",
+        "endPointId": "corner1:p0"
+      },
+      {
+        "id": "bar2",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "label": "Second rider",
+        "kind": "line",
+        "startPointId": "bar2:p0",
+        "endPointId": "bar2:p1"
+      },
+      {
+        "id": "bar2:1",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "label": "Second rider",
+        "kind": "line",
+        "startPointId": "bar2:p1",
+        "endPointId": "bar2:p2"
+      },
+      {
+        "id": "bar2:2",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "label": "Second rider",
+        "kind": "line",
+        "startPointId": "bar2:p2",
+        "endPointId": "bar2:p3"
+      },
+      {
+        "id": "bar2:3",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "label": "Second rider",
+        "kind": "line",
+        "startPointId": "bar2:p3",
+        "endPointId": "bar2:p0"
+      },
+      {
+        "id": "corner2",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "label": "corner2",
+        "kind": "line",
+        "startPointId": "corner2:p0",
+        "endPointId": "corner2:p1"
+      },
+      {
+        "id": "corner2:1",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "label": "corner2",
+        "kind": "line",
+        "startPointId": "corner2:p1",
+        "endPointId": "corner2:p2"
+      },
+      {
+        "id": "corner2:2",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "label": "corner2",
+        "kind": "line",
+        "startPointId": "corner2:p2",
+        "endPointId": "corner2:p3"
+      },
+      {
+        "id": "corner2:3",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "label": "corner2",
+        "kind": "line",
+        "startPointId": "corner2:p3",
+        "endPointId": "corner2:p0"
+      },
+      {
+        "id": "word.0",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "line",
+        "startPointId": "word.0:p0",
+        "endPointId": "word.0:p1"
+      },
+      {
+        "id": "word.0:1",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "line",
+        "startPointId": "word.0:p1",
+        "endPointId": "word.0:p2"
+      },
+      {
+        "id": "word.0:2",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "line",
+        "startPointId": "word.0:p2",
+        "endPointId": "word.0:p3"
+      },
+      {
+        "id": "word.0:3",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "line",
+        "startPointId": "word.0:p3",
+        "endPointId": "word.0:p4"
+      },
+      {
+        "id": "word.0:4",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "line",
+        "startPointId": "word.0:p4",
+        "endPointId": "word.0:p5"
+      },
+      {
+        "id": "word.0:5",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "line",
+        "startPointId": "word.0:p5",
+        "endPointId": "word.0:p6"
+      },
+      {
+        "id": "word.0:6",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "line",
+        "startPointId": "word.0:p6",
+        "endPointId": "word.0:p7"
+      },
+      {
+        "id": "word.0:7",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "line",
+        "startPointId": "word.0:p7",
+        "endPointId": "word.0:p0"
+      },
+      {
+        "id": "word.1",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.1:p0",
+        "control1PointId": "word.1:a0",
+        "control2PointId": "word.1:b0",
+        "endPointId": "word.1:p1"
+      },
+      {
+        "id": "word.1:1",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.1:p1",
+        "control1PointId": "word.1:a1",
+        "control2PointId": "word.1:b1",
+        "endPointId": "word.1:p2"
+      },
+      {
+        "id": "word.1:2",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.1:p2",
+        "control1PointId": "word.1:a2",
+        "control2PointId": "word.1:b2",
+        "endPointId": "word.1:p3"
+      },
+      {
+        "id": "word.1:3",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.1:p3",
+        "control1PointId": "word.1:a3",
+        "control2PointId": "word.1:b3",
+        "endPointId": "word.1:p4"
+      },
+      {
+        "id": "word.1:4",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.1:p4",
+        "control1PointId": "word.1:a4",
+        "control2PointId": "word.1:b4",
+        "endPointId": "word.1:p5"
+      },
+      {
+        "id": "word.1:5",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.1:p5",
+        "control1PointId": "word.1:a5",
+        "control2PointId": "word.1:b5",
+        "endPointId": "word.1:p6"
+      },
+      {
+        "id": "word.1:6",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.1:p6",
+        "control1PointId": "word.1:a6",
+        "control2PointId": "word.1:b6",
+        "endPointId": "word.1:p7"
+      },
+      {
+        "id": "word.1:7",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.1:p7",
+        "control1PointId": "word.1:a7",
+        "control2PointId": "word.1:b7",
+        "endPointId": "word.1:p8"
+      },
+      {
+        "id": "word.1:8",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.1:p8",
+        "control1PointId": "word.1:a8",
+        "control2PointId": "word.1:b8",
+        "endPointId": "word.1:p9"
+      },
+      {
+        "id": "word.1:9",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.1:p9",
+        "control1PointId": "word.1:a9",
+        "control2PointId": "word.1:b9",
+        "endPointId": "word.1:p10"
+      },
+      {
+        "id": "word.1:10",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "line",
+        "startPointId": "word.1:p10",
+        "endPointId": "word.1:p11"
+      },
+      {
+        "id": "word.1:11",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.1:p11",
+        "control1PointId": "word.1:a11",
+        "control2PointId": "word.1:b11",
+        "endPointId": "word.1:p12"
+      },
+      {
+        "id": "word.1:12",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.1:p12",
+        "control1PointId": "word.1:a12",
+        "control2PointId": "word.1:b12",
+        "endPointId": "word.1:p13"
+      },
+      {
+        "id": "word.1:13",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.1:p13",
+        "control1PointId": "word.1:a13",
+        "control2PointId": "word.1:b13",
+        "endPointId": "word.1:p14"
+      },
+      {
+        "id": "word.1:14",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.1:p14",
+        "control1PointId": "word.1:a14",
+        "control2PointId": "word.1:b14",
+        "endPointId": "word.1:p15"
+      },
+      {
+        "id": "word.1:15",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.1:p15",
+        "control1PointId": "word.1:a15",
+        "control2PointId": "word.1:b15",
+        "endPointId": "word.1:p16"
+      },
+      {
+        "id": "word.1:16",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.1:p16",
+        "control1PointId": "word.1:a16",
+        "control2PointId": "word.1:b16",
+        "endPointId": "word.1:p17"
+      },
+      {
+        "id": "word.1:17",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "line",
+        "startPointId": "word.1:p17",
+        "endPointId": "word.1:p18"
+      },
+      {
+        "id": "word.1:18",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.1:p18",
+        "control1PointId": "word.1:a18",
+        "control2PointId": "word.1:b18",
+        "endPointId": "word.1:p19"
+      },
+      {
+        "id": "word.1:19",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.1:p19",
+        "control1PointId": "word.1:a19",
+        "control2PointId": "word.1:b19",
+        "endPointId": "word.1:p20"
+      },
+      {
+        "id": "word.1:20",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.1:p20",
+        "control1PointId": "word.1:a20",
+        "control2PointId": "word.1:b20",
+        "endPointId": "word.1:p21"
+      },
+      {
+        "id": "word.1:21",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.1:p21",
+        "control1PointId": "word.1:a21",
+        "control2PointId": "word.1:b21",
+        "endPointId": "word.1:p22"
+      },
+      {
+        "id": "word.1:22",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.1:p22",
+        "control1PointId": "word.1:a22",
+        "control2PointId": "word.1:b22",
+        "endPointId": "word.1:p23"
+      },
+      {
+        "id": "word.1:23",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.1:p23",
+        "control1PointId": "word.1:a23",
+        "control2PointId": "word.1:b23",
+        "endPointId": "word.1:p24"
+      },
+      {
+        "id": "word.1:24",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.1:p24",
+        "control1PointId": "word.1:a24",
+        "control2PointId": "word.1:b24",
+        "endPointId": "word.1:p25"
+      },
+      {
+        "id": "word.1:25",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "line",
+        "startPointId": "word.1:p25",
+        "endPointId": "word.1:p26"
+      },
+      {
+        "id": "word.1:26",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "line",
+        "startPointId": "word.1:p26",
+        "endPointId": "word.1:p27"
+      },
+      {
+        "id": "word.1:27",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "line",
+        "startPointId": "word.1:p27",
+        "endPointId": "word.1:p28"
+      },
+      {
+        "id": "word.1:28",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "line",
+        "startPointId": "word.1:p28",
+        "endPointId": "word.1:p29"
+      },
+      {
+        "id": "word.1:29",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.1:p29",
+        "control1PointId": "word.1:a29",
+        "control2PointId": "word.1:b29",
+        "endPointId": "word.1:p30"
+      },
+      {
+        "id": "word.1:30",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.1:p30",
+        "control1PointId": "word.1:a30",
+        "control2PointId": "word.1:b30",
+        "endPointId": "word.1:p31"
+      },
+      {
+        "id": "word.1:31",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.1:p31",
+        "control1PointId": "word.1:a31",
+        "control2PointId": "word.1:b31",
+        "endPointId": "word.1:p0"
+      },
+      {
+        "id": "word.2",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.2:p0",
+        "control1PointId": "word.2:a0",
+        "control2PointId": "word.2:b0",
+        "endPointId": "word.2:p1"
+      },
+      {
+        "id": "word.2:1",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.2:p1",
+        "control1PointId": "word.2:a1",
+        "control2PointId": "word.2:b1",
+        "endPointId": "word.2:p2"
+      },
+      {
+        "id": "word.2:2",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.2:p2",
+        "control1PointId": "word.2:a2",
+        "control2PointId": "word.2:b2",
+        "endPointId": "word.2:p3"
+      },
+      {
+        "id": "word.2:3",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "line",
+        "startPointId": "word.2:p3",
+        "endPointId": "word.2:p4"
+      },
+      {
+        "id": "word.2:4",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.2:p4",
+        "control1PointId": "word.2:a4",
+        "control2PointId": "word.2:b4",
+        "endPointId": "word.2:p5"
+      },
+      {
+        "id": "word.2:5",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.2:p5",
+        "control1PointId": "word.2:a5",
+        "control2PointId": "word.2:b5",
+        "endPointId": "word.2:p6"
+      },
+      {
+        "id": "word.2:6",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.2:p6",
+        "control1PointId": "word.2:a6",
+        "control2PointId": "word.2:b6",
+        "endPointId": "word.2:p7"
+      },
+      {
+        "id": "word.2:7",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.2:p7",
+        "control1PointId": "word.2:a7",
+        "control2PointId": "word.2:b7",
+        "endPointId": "word.2:p8"
+      },
+      {
+        "id": "word.2:8",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.2:p8",
+        "control1PointId": "word.2:a8",
+        "control2PointId": "word.2:b8",
+        "endPointId": "word.2:p9"
+      },
+      {
+        "id": "word.2:9",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.2:p9",
+        "control1PointId": "word.2:a9",
+        "control2PointId": "word.2:b9",
+        "endPointId": "word.2:p10"
+      },
+      {
+        "id": "word.2:10",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.2:p10",
+        "control1PointId": "word.2:a10",
+        "control2PointId": "word.2:b10",
+        "endPointId": "word.2:p11"
+      },
+      {
+        "id": "word.2:11",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.2:p11",
+        "control1PointId": "word.2:a11",
+        "control2PointId": "word.2:b11",
+        "endPointId": "word.2:p12"
+      },
+      {
+        "id": "word.2:12",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.2:p12",
+        "control1PointId": "word.2:a12",
+        "control2PointId": "word.2:b12",
+        "endPointId": "word.2:p13"
+      },
+      {
+        "id": "word.2:13",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.2:p13",
+        "control1PointId": "word.2:a13",
+        "control2PointId": "word.2:b13",
+        "endPointId": "word.2:p0"
+      },
+      {
+        "id": "word.3",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "line",
+        "startPointId": "word.3:p0",
+        "endPointId": "word.3:p1"
+      },
+      {
+        "id": "word.3:1",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "line",
+        "startPointId": "word.3:p1",
+        "endPointId": "word.3:p2"
+      },
+      {
+        "id": "word.3:2",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "line",
+        "startPointId": "word.3:p2",
+        "endPointId": "word.3:p3"
+      },
+      {
+        "id": "word.3:3",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "line",
+        "startPointId": "word.3:p3",
+        "endPointId": "word.3:p4"
+      },
+      {
+        "id": "word.3:4",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "line",
+        "startPointId": "word.3:p4",
+        "endPointId": "word.3:p5"
+      },
+      {
+        "id": "word.3:5",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.3:p5",
+        "control1PointId": "word.3:a5",
+        "control2PointId": "word.3:b5",
+        "endPointId": "word.3:p6"
+      },
+      {
+        "id": "word.3:6",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.3:p6",
+        "control1PointId": "word.3:a6",
+        "control2PointId": "word.3:b6",
+        "endPointId": "word.3:p7"
+      },
+      {
+        "id": "word.3:7",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.3:p7",
+        "control1PointId": "word.3:a7",
+        "control2PointId": "word.3:b7",
+        "endPointId": "word.3:p8"
+      },
+      {
+        "id": "word.3:8",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.3:p8",
+        "control1PointId": "word.3:a8",
+        "control2PointId": "word.3:b8",
+        "endPointId": "word.3:p9"
+      },
+      {
+        "id": "word.3:9",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.3:p9",
+        "control1PointId": "word.3:a9",
+        "control2PointId": "word.3:b9",
+        "endPointId": "word.3:p10"
+      },
+      {
+        "id": "word.3:10",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "line",
+        "startPointId": "word.3:p10",
+        "endPointId": "word.3:p11"
+      },
+      {
+        "id": "word.3:11",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "line",
+        "startPointId": "word.3:p11",
+        "endPointId": "word.3:p12"
+      },
+      {
+        "id": "word.3:12",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "line",
+        "startPointId": "word.3:p12",
+        "endPointId": "word.3:p13"
+      },
+      {
+        "id": "word.3:13",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.3:p13",
+        "control1PointId": "word.3:a13",
+        "control2PointId": "word.3:b13",
+        "endPointId": "word.3:p14"
+      },
+      {
+        "id": "word.3:14",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.3:p14",
+        "control1PointId": "word.3:a14",
+        "control2PointId": "word.3:b14",
+        "endPointId": "word.3:p15"
+      },
+      {
+        "id": "word.3:15",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.3:p15",
+        "control1PointId": "word.3:a15",
+        "control2PointId": "word.3:b15",
+        "endPointId": "word.3:p16"
+      },
+      {
+        "id": "word.3:16",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.3:p16",
+        "control1PointId": "word.3:a16",
+        "control2PointId": "word.3:b16",
+        "endPointId": "word.3:p17"
+      },
+      {
+        "id": "word.3:17",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.3:p17",
+        "control1PointId": "word.3:a17",
+        "control2PointId": "word.3:b17",
+        "endPointId": "word.3:p0"
+      },
+      {
+        "id": "word.4",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.4:p0",
+        "control1PointId": "word.4:a0",
+        "control2PointId": "word.4:b0",
+        "endPointId": "word.4:p1"
+      },
+      {
+        "id": "word.4:1",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.4:p1",
+        "control1PointId": "word.4:a1",
+        "control2PointId": "word.4:b1",
+        "endPointId": "word.4:p2"
+      },
+      {
+        "id": "word.4:2",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.4:p2",
+        "control1PointId": "word.4:a2",
+        "control2PointId": "word.4:b2",
+        "endPointId": "word.4:p3"
+      },
+      {
+        "id": "word.4:3",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.4:p3",
+        "control1PointId": "word.4:a3",
+        "control2PointId": "word.4:b3",
+        "endPointId": "word.4:p4"
+      },
+      {
+        "id": "word.4:4",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.4:p4",
+        "control1PointId": "word.4:a4",
+        "control2PointId": "word.4:b4",
+        "endPointId": "word.4:p5"
+      },
+      {
+        "id": "word.4:5",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.4:p5",
+        "control1PointId": "word.4:a5",
+        "control2PointId": "word.4:b5",
+        "endPointId": "word.4:p6"
+      },
+      {
+        "id": "word.4:6",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.4:p6",
+        "control1PointId": "word.4:a6",
+        "control2PointId": "word.4:b6",
+        "endPointId": "word.4:p7"
+      },
+      {
+        "id": "word.4:7",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.4:p7",
+        "control1PointId": "word.4:a7",
+        "control2PointId": "word.4:b7",
+        "endPointId": "word.4:p8"
+      },
+      {
+        "id": "word.4:8",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.4:p8",
+        "control1PointId": "word.4:a8",
+        "control2PointId": "word.4:b8",
+        "endPointId": "word.4:p9"
+      },
+      {
+        "id": "word.4:9",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "line",
+        "startPointId": "word.4:p9",
+        "endPointId": "word.4:p10"
+      },
+      {
+        "id": "word.4:10",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "line",
+        "startPointId": "word.4:p10",
+        "endPointId": "word.4:p11"
+      },
+      {
+        "id": "word.4:11",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "line",
+        "startPointId": "word.4:p11",
+        "endPointId": "word.4:p12"
+      },
+      {
+        "id": "word.4:12",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "line",
+        "startPointId": "word.4:p12",
+        "endPointId": "word.4:p13"
+      },
+      {
+        "id": "word.4:13",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "line",
+        "startPointId": "word.4:p13",
+        "endPointId": "word.4:p14"
+      },
+      {
+        "id": "word.4:14",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "line",
+        "startPointId": "word.4:p14",
+        "endPointId": "word.4:p15"
+      },
+      {
+        "id": "word.4:15",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "line",
+        "startPointId": "word.4:p15",
+        "endPointId": "word.4:p16"
+      },
+      {
+        "id": "word.4:16",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.4:p16",
+        "control1PointId": "word.4:a16",
+        "control2PointId": "word.4:b16",
+        "endPointId": "word.4:p17"
+      },
+      {
+        "id": "word.4:17",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.4:p17",
+        "control1PointId": "word.4:a17",
+        "control2PointId": "word.4:b17",
+        "endPointId": "word.4:p18"
+      },
+      {
+        "id": "word.4:18",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.4:p18",
+        "control1PointId": "word.4:a18",
+        "control2PointId": "word.4:b18",
+        "endPointId": "word.4:p0"
+      },
+      {
+        "id": "word.5",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.5:p0",
+        "control1PointId": "word.5:a0",
+        "control2PointId": "word.5:b0",
+        "endPointId": "word.5:p1"
+      },
+      {
+        "id": "word.5:1",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.5:p1",
+        "control1PointId": "word.5:a1",
+        "control2PointId": "word.5:b1",
+        "endPointId": "word.5:p2"
+      },
+      {
+        "id": "word.5:2",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.5:p2",
+        "control1PointId": "word.5:a2",
+        "control2PointId": "word.5:b2",
+        "endPointId": "word.5:p3"
+      },
+      {
+        "id": "word.5:3",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.5:p3",
+        "control1PointId": "word.5:a3",
+        "control2PointId": "word.5:b3",
+        "endPointId": "word.5:p4"
+      },
+      {
+        "id": "word.5:4",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.5:p4",
+        "control1PointId": "word.5:a4",
+        "control2PointId": "word.5:b4",
+        "endPointId": "word.5:p5"
+      },
+      {
+        "id": "word.5:5",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.5:p5",
+        "control1PointId": "word.5:a5",
+        "control2PointId": "word.5:b5",
+        "endPointId": "word.5:p6"
+      },
+      {
+        "id": "word.5:6",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.5:p6",
+        "control1PointId": "word.5:a6",
+        "control2PointId": "word.5:b6",
+        "endPointId": "word.5:p7"
+      },
+      {
+        "id": "word.5:7",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.5:p7",
+        "control1PointId": "word.5:a7",
+        "control2PointId": "word.5:b7",
+        "endPointId": "word.5:p8"
+      },
+      {
+        "id": "word.5:8",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.5:p8",
+        "control1PointId": "word.5:a8",
+        "control2PointId": "word.5:b8",
+        "endPointId": "word.5:p9"
+      },
+      {
+        "id": "word.5:9",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.5:p9",
+        "control1PointId": "word.5:a9",
+        "control2PointId": "word.5:b9",
+        "endPointId": "word.5:p10"
+      },
+      {
+        "id": "word.5:10",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.5:p10",
+        "control1PointId": "word.5:a10",
+        "control2PointId": "word.5:b10",
+        "endPointId": "word.5:p11"
+      },
+      {
+        "id": "word.5:11",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.5:p11",
+        "control1PointId": "word.5:a11",
+        "control2PointId": "word.5:b11",
+        "endPointId": "word.5:p0"
+      },
+      {
+        "id": "word.6",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.6:p0",
+        "control1PointId": "word.6:a0",
+        "control2PointId": "word.6:b0",
+        "endPointId": "word.6:p1"
+      },
+      {
+        "id": "word.6:1",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.6:p1",
+        "control1PointId": "word.6:a1",
+        "control2PointId": "word.6:b1",
+        "endPointId": "word.6:p2"
+      },
+      {
+        "id": "word.6:2",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.6:p2",
+        "control1PointId": "word.6:a2",
+        "control2PointId": "word.6:b2",
+        "endPointId": "word.6:p3"
+      },
+      {
+        "id": "word.6:3",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.6:p3",
+        "control1PointId": "word.6:a3",
+        "control2PointId": "word.6:b3",
+        "endPointId": "word.6:p4"
+      },
+      {
+        "id": "word.6:4",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.6:p4",
+        "control1PointId": "word.6:a4",
+        "control2PointId": "word.6:b4",
+        "endPointId": "word.6:p5"
+      },
+      {
+        "id": "word.6:5",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.6:p5",
+        "control1PointId": "word.6:a5",
+        "control2PointId": "word.6:b5",
+        "endPointId": "word.6:p6"
+      },
+      {
+        "id": "word.6:6",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.6:p6",
+        "control1PointId": "word.6:a6",
+        "control2PointId": "word.6:b6",
+        "endPointId": "word.6:p7"
+      },
+      {
+        "id": "word.6:7",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.6:p7",
+        "control1PointId": "word.6:a7",
+        "control2PointId": "word.6:b7",
+        "endPointId": "word.6:p8"
+      },
+      {
+        "id": "word.6:8",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.6:p8",
+        "control1PointId": "word.6:a8",
+        "control2PointId": "word.6:b8",
+        "endPointId": "word.6:p9"
+      },
+      {
+        "id": "word.6:9",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.6:p9",
+        "control1PointId": "word.6:a9",
+        "control2PointId": "word.6:b9",
+        "endPointId": "word.6:p10"
+      },
+      {
+        "id": "word.6:10",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "line",
+        "startPointId": "word.6:p10",
+        "endPointId": "word.6:p11"
+      },
+      {
+        "id": "word.6:11",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "line",
+        "startPointId": "word.6:p11",
+        "endPointId": "word.6:p12"
+      },
+      {
+        "id": "word.6:12",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.6:p12",
+        "control1PointId": "word.6:a12",
+        "control2PointId": "word.6:b12",
+        "endPointId": "word.6:p13"
+      },
+      {
+        "id": "word.6:13",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.6:p13",
+        "control1PointId": "word.6:a13",
+        "control2PointId": "word.6:b13",
+        "endPointId": "word.6:p14"
+      },
+      {
+        "id": "word.6:14",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.6:p14",
+        "control1PointId": "word.6:a14",
+        "control2PointId": "word.6:b14",
+        "endPointId": "word.6:p15"
+      },
+      {
+        "id": "word.6:15",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.6:p15",
+        "control1PointId": "word.6:a15",
+        "control2PointId": "word.6:b15",
+        "endPointId": "word.6:p16"
+      },
+      {
+        "id": "word.6:16",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.6:p16",
+        "control1PointId": "word.6:a16",
+        "control2PointId": "word.6:b16",
+        "endPointId": "word.6:p17"
+      },
+      {
+        "id": "word.6:17",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.6:p17",
+        "control1PointId": "word.6:a17",
+        "control2PointId": "word.6:b17",
+        "endPointId": "word.6:p18"
+      },
+      {
+        "id": "word.6:18",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "line",
+        "startPointId": "word.6:p18",
+        "endPointId": "word.6:p19"
+      },
+      {
+        "id": "word.6:19",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.6:p19",
+        "control1PointId": "word.6:a19",
+        "control2PointId": "word.6:b19",
+        "endPointId": "word.6:p20"
+      },
+      {
+        "id": "word.6:20",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.6:p20",
+        "control1PointId": "word.6:a20",
+        "control2PointId": "word.6:b20",
+        "endPointId": "word.6:p21"
+      },
+      {
+        "id": "word.6:21",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.6:p21",
+        "control1PointId": "word.6:a21",
+        "control2PointId": "word.6:b21",
+        "endPointId": "word.6:p0"
+      },
+      {
+        "id": "word.7",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "line",
+        "startPointId": "word.7:p0",
+        "endPointId": "word.7:p1"
+      },
+      {
+        "id": "word.7:1",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.7:p1",
+        "control1PointId": "word.7:a1",
+        "control2PointId": "word.7:b1",
+        "endPointId": "word.7:p2"
+      },
+      {
+        "id": "word.7:2",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.7:p2",
+        "control1PointId": "word.7:a2",
+        "control2PointId": "word.7:b2",
+        "endPointId": "word.7:p3"
+      },
+      {
+        "id": "word.7:3",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.7:p3",
+        "control1PointId": "word.7:a3",
+        "control2PointId": "word.7:b3",
+        "endPointId": "word.7:p4"
+      },
+      {
+        "id": "word.7:4",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.7:p4",
+        "control1PointId": "word.7:a4",
+        "control2PointId": "word.7:b4",
+        "endPointId": "word.7:p5"
+      },
+      {
+        "id": "word.7:5",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.7:p5",
+        "control1PointId": "word.7:a5",
+        "control2PointId": "word.7:b5",
+        "endPointId": "word.7:p6"
+      },
+      {
+        "id": "word.7:6",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.7:p6",
+        "control1PointId": "word.7:a6",
+        "control2PointId": "word.7:b6",
+        "endPointId": "word.7:p0"
+      },
+      {
+        "id": "word.8",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "line",
+        "startPointId": "word.8:p0",
+        "endPointId": "word.8:p1"
+      },
+      {
+        "id": "word.8:1",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "line",
+        "startPointId": "word.8:p1",
+        "endPointId": "word.8:p2"
+      },
+      {
+        "id": "word.8:2",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "line",
+        "startPointId": "word.8:p2",
+        "endPointId": "word.8:p3"
+      },
+      {
+        "id": "word.8:3",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.8:p3",
+        "control1PointId": "word.8:a3",
+        "control2PointId": "word.8:b3",
+        "endPointId": "word.8:p4"
+      },
+      {
+        "id": "word.8:4",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.8:p4",
+        "control1PointId": "word.8:a4",
+        "control2PointId": "word.8:b4",
+        "endPointId": "word.8:p5"
+      },
+      {
+        "id": "word.8:5",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.8:p5",
+        "control1PointId": "word.8:a5",
+        "control2PointId": "word.8:b5",
+        "endPointId": "word.8:p6"
+      },
+      {
+        "id": "word.8:6",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.8:p6",
+        "control1PointId": "word.8:a6",
+        "control2PointId": "word.8:b6",
+        "endPointId": "word.8:p7"
+      },
+      {
+        "id": "word.8:7",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.8:p7",
+        "control1PointId": "word.8:a7",
+        "control2PointId": "word.8:b7",
+        "endPointId": "word.8:p8"
+      },
+      {
+        "id": "word.8:8",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.8:p8",
+        "control1PointId": "word.8:a8",
+        "control2PointId": "word.8:b8",
+        "endPointId": "word.8:p9"
+      },
+      {
+        "id": "word.8:9",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.8:p9",
+        "control1PointId": "word.8:a9",
+        "control2PointId": "word.8:b9",
+        "endPointId": "word.8:p10"
+      },
+      {
+        "id": "word.8:10",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.8:p10",
+        "control1PointId": "word.8:a10",
+        "control2PointId": "word.8:b10",
+        "endPointId": "word.8:p11"
+      },
+      {
+        "id": "word.8:11",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.8:p11",
+        "control1PointId": "word.8:a11",
+        "control2PointId": "word.8:b11",
+        "endPointId": "word.8:p12"
+      },
+      {
+        "id": "word.8:12",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.8:p12",
+        "control1PointId": "word.8:a12",
+        "control2PointId": "word.8:b12",
+        "endPointId": "word.8:p13"
+      },
+      {
+        "id": "word.8:13",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.8:p13",
+        "control1PointId": "word.8:a13",
+        "control2PointId": "word.8:b13",
+        "endPointId": "word.8:p14"
+      },
+      {
+        "id": "word.8:14",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "line",
+        "startPointId": "word.8:p14",
+        "endPointId": "word.8:p15"
+      },
+      {
+        "id": "word.8:15",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "line",
+        "startPointId": "word.8:p15",
+        "endPointId": "word.8:p16"
+      },
+      {
+        "id": "word.8:16",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "line",
+        "startPointId": "word.8:p16",
+        "endPointId": "word.8:p17"
+      },
+      {
+        "id": "word.8:17",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.8:p17",
+        "control1PointId": "word.8:a17",
+        "control2PointId": "word.8:b17",
+        "endPointId": "word.8:p18"
+      },
+      {
+        "id": "word.8:18",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.8:p18",
+        "control1PointId": "word.8:a18",
+        "control2PointId": "word.8:b18",
+        "endPointId": "word.8:p19"
+      },
+      {
+        "id": "word.8:19",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.8:p19",
+        "control1PointId": "word.8:a19",
+        "control2PointId": "word.8:b19",
+        "endPointId": "word.8:p20"
+      },
+      {
+        "id": "word.8:20",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.8:p20",
+        "control1PointId": "word.8:a20",
+        "control2PointId": "word.8:b20",
+        "endPointId": "word.8:p21"
+      },
+      {
+        "id": "word.8:21",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.8:p21",
+        "control1PointId": "word.8:a21",
+        "control2PointId": "word.8:b21",
+        "endPointId": "word.8:p22"
+      },
+      {
+        "id": "word.8:22",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "line",
+        "startPointId": "word.8:p22",
+        "endPointId": "word.8:p23"
+      },
+      {
+        "id": "word.8:23",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "line",
+        "startPointId": "word.8:p23",
+        "endPointId": "word.8:p24"
+      },
+      {
+        "id": "word.8:24",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "line",
+        "startPointId": "word.8:p24",
+        "endPointId": "word.8:p25"
+      },
+      {
+        "id": "word.8:25",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.8:p25",
+        "control1PointId": "word.8:a25",
+        "control2PointId": "word.8:b25",
+        "endPointId": "word.8:p26"
+      },
+      {
+        "id": "word.8:26",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.8:p26",
+        "control1PointId": "word.8:a26",
+        "control2PointId": "word.8:b26",
+        "endPointId": "word.8:p27"
+      },
+      {
+        "id": "word.8:27",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.8:p27",
+        "control1PointId": "word.8:a27",
+        "control2PointId": "word.8:b27",
+        "endPointId": "word.8:p28"
+      },
+      {
+        "id": "word.8:28",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.8:p28",
+        "control1PointId": "word.8:a28",
+        "control2PointId": "word.8:b28",
+        "endPointId": "word.8:p29"
+      },
+      {
+        "id": "word.8:29",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "bezier",
+        "startPointId": "word.8:p29",
+        "control1PointId": "word.8:a29",
+        "control2PointId": "word.8:b29",
+        "endPointId": "word.8:p30"
+      },
+      {
+        "id": "word.8:30",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "line",
+        "startPointId": "word.8:p30",
+        "endPointId": "word.8:p31"
+      },
+      {
+        "id": "word.8:31",
+        "appearance": {
+          "stroke": "none"
+        },
+        "construction": false,
+        "kind": "line",
+        "startPointId": "word.8:p31",
+        "endPointId": "word.8:p0"
+      }
+    ],
+    "regions": [
+      {
+        "area": {
+          "inside": [
+            {
+              "entityId": "bar1"
+            }
+          ],
+          "outside": [],
+          "alternatives": [
+            {
+              "inside": [
+                {
+                  "entityId": "corner1"
+                },
+                {
+                  "entityId": "wheel1"
+                }
+              ],
+              "outside": []
+            },
+            {
+              "inside": [
+                {
+                  "entityId": "bar2"
+                }
+              ],
+              "outside": []
+            },
+            {
+              "inside": [
+                {
+                  "entityId": "corner2"
+                },
+                {
+                  "entityId": "wheel2"
+                }
+              ],
+              "outside": []
+            }
+          ]
+        },
+        "fill": "#1f3fd0",
+        "fillRule": "nonzero",
+        "holeSeedEntityIds": [],
+        "id": "t",
+        "outerSeedEntityId": "bar1"
+      },
+      {
+        "area": {
+          "inside": [
+            {
+              "entityId": "word.0"
+            }
+          ],
+          "outside": [],
+          "alternatives": [
+            {
+              "inside": [
+                {
+                  "entityId": "word.1"
+                }
+              ],
+              "outside": [
+                {
+                  "entityId": "word.2"
+                }
+              ]
+            },
+            {
+              "inside": [
+                {
+                  "entityId": "word.3"
+                }
+              ],
+              "outside": []
+            },
+            {
+              "inside": [
+                {
+                  "entityId": "word.4"
+                }
+              ],
+              "outside": [
+                {
+                  "entityId": "word.5"
+                }
+              ]
+            },
+            {
+              "inside": [
+                {
+                  "entityId": "word.6"
+                }
+              ],
+              "outside": [
+                {
+                  "entityId": "word.7"
+                }
+              ]
+            },
+            {
+              "inside": [
+                {
+                  "entityId": "word.8"
+                }
+              ],
+              "outside": []
+            }
+          ]
+        },
+        "fill": "#1f3fd0",
+        "fillRule": "nonzero",
+        "holeSeedEntityIds": [],
+        "id": "word",
+        "outerSeedEntityId": "word.0"
+      }
+    ]
+  },
+  "title": "Tandem",
+  "version": 6
+}

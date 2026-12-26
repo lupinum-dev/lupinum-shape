@@ -1,0 +1,61 @@
+{
+  "present": {
+    "look": "paper",
+    "client": "Fermata",
+    "language": "en",
+    "accent": "#b4532a",
+    "words": {
+      "cover": {
+        "text": "A small hall for chamber music."
+      },
+      "mark": {
+        "title": "A sound and its echo",
+        "text": "Above the line the sound, below it the echo: one step later."
+      },
+      "construction": {
+        "title": "Five circles, one line",
+        "text": "All circles share one centre. The line across it changes ink and paper."
+      },
+      "colour": {
+        "title": "The colour of the curtain",
+        "text": "One dark plum for everything. It stays calm on a poster and readable on a ticket."
+      },
+      "small": {
+        "title": "Small, it is a fermata",
+        "text": "Below 40 px two rings go. An arc over a point stays."
+      }
+    },
+    "font": "EB Garamond",
+    "slides": [
+      "cover",
+      "mark",
+      "construction",
+      "sizes",
+      "grid",
+      "lockup",
+      "clearspace",
+      "colour",
+      "small",
+      "reversed"
+    ]
+  },
+  "mockups": {
+    "scenes": [
+      "poster",
+      "cards",
+      "website",
+      "report",
+      "app"
+    ],
+    "texts": {
+      "person": "Clara Winter",
+      "role": "Artistic director",
+      "address": "4 Linden Row, Hillcrest",
+      "phone": "+44 1632 960 214",
+      "web": "fermata.example",
+      "claim": "Stay for the silence.",
+      "menu": "Season, Tickets, House",
+      "report": "Season 2027"
+    }
+  }
+}
