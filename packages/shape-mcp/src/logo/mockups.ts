@@ -1,3 +1,4 @@
+import { embedSlideFonts } from "@lupinum/shape/export";
 import type { Logo } from "./build";
 import { readColor } from "./build";
 import { LogoError } from "./errors";
@@ -118,7 +119,7 @@ export async function mockups(
         png: await toPng(svg, 1200),
         lines: [`Scene ${scene}, only as this picture; no file was written`],
       };
-    await workspace.write(name, `mockups/${scene}.svg`, svg);
+    await workspace.write(name, `mockups/${scene}.svg`, await withFonts(scene, svg));
     await workspace.write(name, `mockups/${scene}.png`, await toPng(svg, W));
     pages.push(svg);
   }
@@ -133,6 +134,17 @@ export async function mockups(
         : []),
     ],
   };
+}
+
+/** The faces `say` uses travel in the file; a viewer without Inter would show another font. */
+async function withFonts(id: string, svg: string) {
+  const weights = new Set([...svg.matchAll(/<text\b[^>]* font-weight="(\d+)"/g)].map((m) => m[1]));
+  const fonts = [...weights].map((weight) => ({
+    family: "Inter",
+    weight: Number(weight),
+    style: "normal" as const,
+  }));
+  return (await embedSlideFonts({ id, svg, width: W, height: H, fonts })).svg;
 }
 
 type Box = { x: number; y: number; w: number; h: number; r?: number; fill: string; more?: string };
