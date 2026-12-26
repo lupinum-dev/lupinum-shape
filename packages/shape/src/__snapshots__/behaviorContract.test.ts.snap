@@ -1,0 +1,525 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`behavior contract > locks representative command, transaction, project JSON, and SVG evidence 1`] = `
+{
+  "after": {
+    "exportSettings": {
+      "includeConstruction": false,
+      "includeSource": false,
+      "padding": 8,
+      "precision": 2,
+    },
+    "sketch": {
+      "constraints": [
+        {
+          "id": "c9",
+          "targets": [
+            {
+              "entityId": "e5",
+              "kind": "entity",
+            },
+          ],
+          "type": "horizontal",
+        },
+        {
+          "id": "c10",
+          "targets": [
+            {
+              "entityId": "e6",
+              "kind": "entity",
+            },
+          ],
+          "type": "vertical",
+        },
+        {
+          "id": "c11",
+          "targets": [
+            {
+              "entityId": "e7",
+              "kind": "entity",
+            },
+          ],
+          "type": "horizontal",
+        },
+        {
+          "id": "c12",
+          "targets": [
+            {
+              "entityId": "e8",
+              "kind": "entity",
+            },
+          ],
+          "type": "vertical",
+        },
+      ],
+      "dimensions": [],
+      "entities": [
+        {
+          "construction": false,
+          "endPointId": "p2",
+          "id": "e5",
+          "kind": "line",
+          "startPointId": "p1",
+        },
+        {
+          "construction": false,
+          "endPointId": "p3",
+          "id": "e6",
+          "kind": "line",
+          "startPointId": "p2",
+        },
+        {
+          "construction": false,
+          "endPointId": "p4",
+          "id": "e7",
+          "kind": "line",
+          "startPointId": "p3",
+        },
+        {
+          "construction": false,
+          "endPointId": "p1",
+          "id": "e8",
+          "kind": "line",
+          "startPointId": "p4",
+        },
+      ],
+      "points": [
+        {
+          "id": "p1",
+          "x": 0,
+          "y": 0,
+        },
+        {
+          "id": "p2",
+          "x": 120,
+          "y": 0,
+        },
+        {
+          "id": "p3",
+          "x": 120,
+          "y": 80,
+        },
+        {
+          "id": "p4",
+          "x": 0,
+          "y": 80,
+        },
+      ],
+      "regions": [],
+    },
+    "title": "Contract",
+    "version": 6,
+  },
+  "diagnostics": [],
+  "projectJson": "{
+  "exportSettings": {
+    "includeConstruction": false,
+    "includeSource": false,
+    "padding": 8,
+    "precision": 2
+  },
+  "sketch": {
+    "points": [
+      {
+        "id": "p1",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "p2",
+        "x": 120,
+        "y": 0
+      },
+      {
+        "id": "p3",
+        "x": 120,
+        "y": 80
+      },
+      {
+        "id": "p4",
+        "x": 0,
+        "y": 80
+      }
+    ],
+    "constraints": [
+      {
+        "id": "c9",
+        "targets": [
+          {
+            "kind": "entity",
+            "entityId": "e5"
+          }
+        ],
+        "type": "horizontal"
+      },
+      {
+        "id": "c10",
+        "targets": [
+          {
+            "kind": "entity",
+            "entityId": "e6"
+          }
+        ],
+        "type": "vertical"
+      },
+      {
+        "id": "c11",
+        "targets": [
+          {
+            "kind": "entity",
+            "entityId": "e7"
+          }
+        ],
+        "type": "horizontal"
+      },
+      {
+        "id": "c12",
+        "targets": [
+          {
+            "kind": "entity",
+            "entityId": "e8"
+          }
+        ],
+        "type": "vertical"
+      }
+    ],
+    "dimensions": [],
+    "entities": [
+      {
+        "id": "e5",
+        "construction": false,
+        "kind": "line",
+        "startPointId": "p1",
+        "endPointId": "p2"
+      },
+      {
+        "id": "e6",
+        "construction": false,
+        "kind": "line",
+        "startPointId": "p2",
+        "endPointId": "p3"
+      },
+      {
+        "id": "e7",
+        "construction": false,
+        "kind": "line",
+        "startPointId": "p3",
+        "endPointId": "p4"
+      },
+      {
+        "id": "e8",
+        "construction": false,
+        "kind": "line",
+        "startPointId": "p4",
+        "endPointId": "p1"
+      }
+    ],
+    "regions": []
+  },
+  "title": "Contract",
+  "version": 6
+}
+",
+  "status": "committed",
+  "svg": "<svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 -8 136 96" role="img" aria-label="Contract">
+  <title>Contract</title>
+  <line x1="0" y1="0" x2="120" y2="0" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="120" y1="0" x2="120" y2="80" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="120" y1="80" x2="0" y2="80" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="0" y1="80" x2="0" y2="0" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+</svg>",
+  "transaction": {
+    "afterSketchIdSignature": "{"e":["e5","e6","e7","e8"],"p":["p1","p2","p3","p4"],"c":["c9","c10","c11","c12"],"d":[],"r":[]}",
+    "beforeSketchIdSignature": "{"e":[],"p":[],"c":[],"d":[],"r":[]}",
+    "changedConstraintIds": [
+      "c9",
+      "c10",
+      "c11",
+      "c12",
+    ],
+    "changedDimensionIds": [],
+    "changedEntityIds": [
+      "e5",
+      "e6",
+      "e7",
+      "e8",
+    ],
+    "changedPointIds": [
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+    ],
+    "changedRegionIds": [],
+    "commandId": "contract-create-rectangle",
+    "commandType": "createRectangle",
+    "documentPatches": [],
+    "inverseDocumentPatches": [],
+    "inversePatches": [
+      {
+        "before": {
+          "id": "c12",
+          "targets": [
+            {
+              "entityId": "e8",
+              "kind": "entity",
+            },
+          ],
+          "type": "vertical",
+        },
+        "constraintId": "c12",
+        "kind": "constraintRemove",
+      },
+      {
+        "before": {
+          "id": "c11",
+          "targets": [
+            {
+              "entityId": "e7",
+              "kind": "entity",
+            },
+          ],
+          "type": "horizontal",
+        },
+        "constraintId": "c11",
+        "kind": "constraintRemove",
+      },
+      {
+        "before": {
+          "id": "c10",
+          "targets": [
+            {
+              "entityId": "e6",
+              "kind": "entity",
+            },
+          ],
+          "type": "vertical",
+        },
+        "constraintId": "c10",
+        "kind": "constraintRemove",
+      },
+      {
+        "before": {
+          "id": "c9",
+          "targets": [
+            {
+              "entityId": "e5",
+              "kind": "entity",
+            },
+          ],
+          "type": "horizontal",
+        },
+        "constraintId": "c9",
+        "kind": "constraintRemove",
+      },
+      {
+        "before": {
+          "construction": false,
+          "endPointId": "p1",
+          "id": "e8",
+          "kind": "line",
+          "startPointId": "p4",
+        },
+        "entityId": "e8",
+        "kind": "entityRemove",
+      },
+      {
+        "before": {
+          "construction": false,
+          "endPointId": "p4",
+          "id": "e7",
+          "kind": "line",
+          "startPointId": "p3",
+        },
+        "entityId": "e7",
+        "kind": "entityRemove",
+      },
+      {
+        "before": {
+          "construction": false,
+          "endPointId": "p3",
+          "id": "e6",
+          "kind": "line",
+          "startPointId": "p2",
+        },
+        "entityId": "e6",
+        "kind": "entityRemove",
+      },
+      {
+        "before": {
+          "construction": false,
+          "endPointId": "p2",
+          "id": "e5",
+          "kind": "line",
+          "startPointId": "p1",
+        },
+        "entityId": "e5",
+        "kind": "entityRemove",
+      },
+      {
+        "before": {
+          "id": "p4",
+          "x": 0,
+          "y": 80,
+        },
+        "kind": "pointRemove",
+        "pointId": "p4",
+      },
+      {
+        "before": {
+          "id": "p3",
+          "x": 120,
+          "y": 80,
+        },
+        "kind": "pointRemove",
+        "pointId": "p3",
+      },
+      {
+        "before": {
+          "id": "p2",
+          "x": 120,
+          "y": 0,
+        },
+        "kind": "pointRemove",
+        "pointId": "p2",
+      },
+      {
+        "before": {
+          "id": "p1",
+          "x": 0,
+          "y": 0,
+        },
+        "kind": "pointRemove",
+        "pointId": "p1",
+      },
+    ],
+    "label": "Rectangle created",
+    "patches": [
+      {
+        "kind": "pointAdd",
+        "point": {
+          "id": "p1",
+          "x": 0,
+          "y": 0,
+        },
+      },
+      {
+        "kind": "pointAdd",
+        "point": {
+          "id": "p2",
+          "x": 120,
+          "y": 0,
+        },
+      },
+      {
+        "kind": "pointAdd",
+        "point": {
+          "id": "p3",
+          "x": 120,
+          "y": 80,
+        },
+      },
+      {
+        "kind": "pointAdd",
+        "point": {
+          "id": "p4",
+          "x": 0,
+          "y": 80,
+        },
+      },
+      {
+        "entity": {
+          "construction": false,
+          "endPointId": "p2",
+          "id": "e5",
+          "kind": "line",
+          "startPointId": "p1",
+        },
+        "kind": "entityAdd",
+      },
+      {
+        "entity": {
+          "construction": false,
+          "endPointId": "p3",
+          "id": "e6",
+          "kind": "line",
+          "startPointId": "p2",
+        },
+        "kind": "entityAdd",
+      },
+      {
+        "entity": {
+          "construction": false,
+          "endPointId": "p4",
+          "id": "e7",
+          "kind": "line",
+          "startPointId": "p3",
+        },
+        "kind": "entityAdd",
+      },
+      {
+        "entity": {
+          "construction": false,
+          "endPointId": "p1",
+          "id": "e8",
+          "kind": "line",
+          "startPointId": "p4",
+        },
+        "kind": "entityAdd",
+      },
+      {
+        "constraint": {
+          "id": "c9",
+          "targets": [
+            {
+              "entityId": "e5",
+              "kind": "entity",
+            },
+          ],
+          "type": "horizontal",
+        },
+        "kind": "constraintAdd",
+      },
+      {
+        "constraint": {
+          "id": "c10",
+          "targets": [
+            {
+              "entityId": "e6",
+              "kind": "entity",
+            },
+          ],
+          "type": "vertical",
+        },
+        "kind": "constraintAdd",
+      },
+      {
+        "constraint": {
+          "id": "c11",
+          "targets": [
+            {
+              "entityId": "e7",
+              "kind": "entity",
+            },
+          ],
+          "type": "horizontal",
+        },
+        "kind": "constraintAdd",
+      },
+      {
+        "constraint": {
+          "id": "c12",
+          "targets": [
+            {
+              "entityId": "e8",
+              "kind": "entity",
+            },
+          ],
+          "type": "vertical",
+        },
+        "kind": "constraintAdd",
+      },
+    ],
+  },
+}
+`;

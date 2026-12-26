@@ -1,0 +1,81 @@
+{
+  "name": "@lupinum/shape",
+  "version": "0.1.0",
+  "description": "Exact 2D geometry for logos: typed commands, constraints, undo, and clean SVG export.",
+  "keywords": [
+    "cad",
+    "constraints",
+    "geometry",
+    "logo",
+    "sketch",
+    "svg"
+  ],
+  "homepage": "https://shape.lupinum.com",
+  "bugs": {
+    "url": "https://github.com/lupinum-dev/lupinum-shape/issues"
+  },
+  "license": "MIT",
+  "author": "Lupinum OG <info@lupinum.com> (https://lupinum.com)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lupinum-dev/lupinum-shape.git",
+    "directory": "packages/shape"
+  },
+  "files": [
+    "dist",
+    "CHANGELOG.md",
+    "FONT-LICENSES.txt"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.mts",
+      "import": "./dist/index.mjs"
+    },
+    "./commands": {
+      "types": "./dist/commands.d.mts",
+      "import": "./dist/commands.mjs"
+    },
+    "./constraints": {
+      "types": "./dist/constraints.d.mts",
+      "import": "./dist/constraints.mjs"
+    },
+    "./export": {
+      "types": "./dist/export.d.mts",
+      "import": "./dist/export.mjs"
+    },
+    "./geometry": {
+      "types": "./dist/geometry.d.mts",
+      "import": "./dist/geometry.mjs"
+    },
+    "./model": {
+      "types": "./dist/model.d.mts",
+      "import": "./dist/model.mjs"
+    },
+    "./schema": {
+      "types": "./dist/schema.d.mts",
+      "import": "./dist/schema.mjs"
+    },
+    "./transactions": {
+      "types": "./dist/transactions.d.mts",
+      "import": "./dist/transactions.mjs"
+    },
+    "./agent-docs": "./dist/agent/AGENTS.md"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "vp pack"
+  },
+  "dependencies": {
+    "effect": "catalog:"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "catalog:"
+  },
+  "engines": {
+    "node": "^22.18.0 || ^24.0.0 || ^26.0.0"
+  }
+}
