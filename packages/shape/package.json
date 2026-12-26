@@ -1,6 +1,6 @@
 {
   "name": "@lupinum/shape",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Exact 2D geometry for logos: typed commands, constraints, undo, and clean SVG export.",
   "keywords": [
     "cad",
