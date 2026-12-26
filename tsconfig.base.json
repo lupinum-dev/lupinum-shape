@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "target": "ES2023",
+    "lib": ["ES2023"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "strict": true,
+    "noEmit": true,
+    "verbatimModuleSyntax": true,
+    "erasableSyntaxOnly": true,
+    "noFallthroughCasesInSwitch": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "skipLibCheck": true,
+    "paths": {
+      "@lupinum/shape": ["./packages/shape/src/index.ts"],
+      "@lupinum/shape/*": ["./packages/shape/src/*.ts"],
+      "@lupinum/shape-mcp/attached-protocol": [
+        "./packages/shape-mcp/src/attached/attachedProtocol.ts"
+      ]
+    }
+  }
+}

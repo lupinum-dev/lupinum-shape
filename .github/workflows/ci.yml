@@ -1,0 +1,61 @@
+name: ci
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  # In libraries, release.yml starts this workflow on the Version packages PR,
+  # because pull requests opened with GITHUB_TOKEN trigger no workflows on their own.
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  check:
+    name: ${{ matrix.task }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        # Keep in sync with the `verify` script in package.json.
+        task: [lint, typecheck, test, 'test:mcp', 'test:packed', 'test:browser', build, audit]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+          # lint compares the pull request with origin/main.
+          fetch-depth: ${{ matrix.task == 'lint' && '0' || '1' }}
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
+        with:
+          node-version: 24
+          check-latest: true
+          package-manager-cache: false
+      - run: corepack enable pnpm
+      - if: matrix.task != 'audit'
+        run: pnpm install --frozen-lockfile
+      - if: matrix.task != 'audit'
+        run: pnpm ${{ matrix.task }}
+        env:
+          # test:browser uses the Chrome of the runner image.
+          E2E_CHANNEL: chrome
+      # Only production advisories that reach a published package block releases.
+      - if: matrix.task == 'audit'
+        run: node scripts/audit-deps.mjs
+
+  # The one required status check for the main branch ruleset.
+  ci:
+    name: ci
+    if: always()
+    needs: check
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    steps:
+      - env:
+          RESULT: ${{ needs.check.result }}
+        run: test "$RESULT" = success

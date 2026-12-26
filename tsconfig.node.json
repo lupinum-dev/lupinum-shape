@@ -1,0 +1,15 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "types": ["node"],
+    "allowImportingTsExtensions": true,
+    "tsBuildInfoFile": "./node_modules/.tmp/node.tsbuildinfo"
+  },
+  "include": [
+    "*.config.ts",
+    "packages/*/vite.config.ts",
+    "apps/*/vite.config.ts",
+    "e2e",
+    "scripts/*.ts"
+  ]
+}

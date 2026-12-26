@@ -1,0 +1,42 @@
+packages:
+  - packages/*
+  - apps/*
+  - docs
+
+catalog:
+  "@effect/platform-browser": 4.2.2
+  "@effect/platform-node": 4.2.2
+  "@effect/vitest": 4.2.2
+  "@modelcontextprotocol/sdk": 1.32.3
+  "@resvg/resvg-js": 2.6.2
+  "@vitejs/plugin-vue": 6.1.2
+  effect: 4.2.2
+  typescript: ~5.9.3
+  vite: npm:@voidzero-dev/vite-plus-core@8.4.5000
+  vite-plus: 1.12.0
+  vitest: 5.1.2
+  vue: ^3.5.46
+  vue-tsc: 3.4.4
+  wawoff2: 2.0.1
+
+# Dependency quarantine: never install versions younger than 24 hours.
+minimumReleaseAge: 1440
+minimumReleaseAgeStrict: true
+# Our own scope skips it: only our protected release workflows publish it.
+minimumReleaseAgeExclude:
+  - "@lupinum/*"
+
+# Only these dependencies may run install scripts.
+allowBuilds:
+  "@parcel/watcher": true
+  esbuild: true
+  # Optional native speed-up; the JavaScript fallback is enough.
+  msgpackr-extract: false
+  sharp: true
+  # Its install script only checks for a native binding, which optional dependencies already provide.
+  unrs-resolver: false
+  vue-demi: true
+
+overrides:
+  # Security floor: @vercel/nft (through nitropack) still pins tar 7. Remove when it requires tar 8.0.2 or newer.
+  tar: 8.1.12
