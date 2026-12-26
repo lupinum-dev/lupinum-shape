@@ -1,0 +1,9 @@
+{
+  "docs": {
+    "nav": { "studio": "Studio" },
+    "footer": {
+      "imprint": "Legal notice",
+      "privacy": "Privacy"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+/* The brand colour: the orange of the construction lines. Every token: https://ginko.lupinum.com/docs/docs-theming */
+:root {
+  --primary: light-dark(#c2410c, #fb8a4c);
+  --primary-foreground: light-dark(#ffffff, #1c0d04);
+  --ring: light-dark(#c2410c, #fb8a4c);
+  --accent: light-dark(#f4f4f5, #27272a);
+  --accent-foreground: light-dark(#18181b, #fafafa);
+}
+.docs-prose img {
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+}
+/* Neutral code panels: tinted with the orange they turn brown. */
+.docs-shell {
+  --ginko-code-frame: #1b1b1f;
+  --ginko-code-bg: #111113;
+  --docs-code-line: #2a2a2f;
+}
