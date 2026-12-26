@@ -1,0 +1,23 @@
+{
+  "name": "@lupinum/shape-studio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vue-tsc --noEmit && vp build",
+    "dev": "vp dev",
+    "preview": "vp preview"
+  },
+  "dependencies": {
+    "@effect/platform-browser": "catalog:",
+    "@lupinum/shape": "workspace:^",
+    "@lupinum/shape-mcp": "workspace:^",
+    "effect": "catalog:",
+    "vue": "catalog:"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "catalog:",
+    "@vue/tsconfig": "^0.9.1",
+    "vue-tsc": "catalog:"
+  }
+}
