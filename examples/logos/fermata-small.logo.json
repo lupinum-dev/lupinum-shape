@@ -1,0 +1,19 @@
+{
+  "title": "Fermata",
+  "idea": "Fermata for small sizes: two rings fewer",
+  "unit": "u",
+  "let": {"u":10},
+  "colors": {"Plum":"#3d1231"},
+  "shapes": {
+    "r1": {"circle":[0,0],"r":"u"},
+    "r2": {"circle":[0,0],"r":"2.25u"},
+    "r3": {"circle":[0,0],"r":"3.5u"},
+    "above": {"rect":["-5u","-5u","10u","5u"]},
+    "below": {"rect":["-5u",0,"10u","5u"]}
+  },
+  "mark": [
+    {"area":"(r3 - r2) & above + r1 & above","fill":"Plum"},
+    {"area":"(r2 - r1) & below","fill":"Plum"}
+  ],
+  "word": {"text":"Fermata","font":"EB Garamond","weight":600,"tracking":-5,"height":"3.5u","gap":"2.5u","place":"right","align":"center","fill":"Plum"}
+}

@@ -10,16 +10,16 @@ const to = (raw: string) => (raw.startsWith("$") ? href(raw) : raw);
 const pegel = "/examples/logos/pegel";
 const others = [
   {
-    name: "Threeleaf",
-    what: "Organic seed from three family farms",
-    folder: "threeleaf",
-    picture: "mockups/package.png",
+    name: "Fermata",
+    what: "A small hall for chamber music",
+    folder: "fermata",
+    picture: "mockups/poster.svg",
   },
   {
-    name: "Duskwing",
-    what: "Street lights that do not harm insects",
-    folder: "duskwing",
-    picture: "mockups/poster.png",
+    name: "Tandem",
+    what: "Cargo bikes that a whole city shares",
+    folder: "tandem",
+    picture: "mockups/app.svg",
   },
 ];
 const ways = [
@@ -60,15 +60,15 @@ const ways = [
       </div>
       <img
         class="hero-picture"
-        src="/examples/logos/threeleaf/slides/03-construction.svg"
+        src="/examples/logos/fermata/slides/03-construction.svg"
         width="1920"
         height="1080"
-        alt="The Threeleaf clover with the circles it is built from"
+        alt="The Fermata mark with the five circles it is built from"
       />
     </section>
 
     <section class="project" aria-labelledby="project-title">
-      <h2 id="project-title">One project, from the brief to the van</h2>
+      <h2 id="project-title">One project, from the brief to the business card</h2>
 
       <div class="step">
         <div class="step-text">
@@ -142,11 +142,11 @@ const ways = [
           </p>
         </div>
         <img
-          :src="`${pegel}/mockups/van.svg`"
+          :src="`${pegel}/mockups/cards.svg`"
           width="1440"
           height="900"
           loading="lazy"
-          alt="The Pegel logo on a van"
+          alt="The Pegel logo on two business cards"
         />
       </div>
     </section>

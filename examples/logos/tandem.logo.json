@@ -1,0 +1,19 @@
+{
+  "title": "Tandem",
+  "idea": "A T in two parts that ride one behind the other; each ends in a quarter of a wheel",
+  "unit": "u",
+  "let": {"u":10,"s":"3u"},
+  "colors": {"Lane blue":"#1f3fd0"},
+  "shapes": {
+    "wheel1": {"circle":["-2.5u","-2u"],"r":"s","label":"Wheel"},
+    "wheel2": {"circle":["-1.5u","2u"],"r":"s","label":"Same wheel"},
+    "bar1": {"rect":["-2.5u","-5u","8u","s"],"label":"First rider"},
+    "corner1": {"rect":["-5.5u","-5u","s","s"]},
+    "bar2": {"rect":["-s/2","-u","s","s"],"label":"Second rider"},
+    "corner2": {"rect":["-s/2","2u","s","s"]}
+  },
+  "mark": [
+    {"id":"t","area":"bar1 + (wheel1 & corner1) + bar2 + (wheel2 & corner2)","fill":"Lane blue"}
+  ],
+  "word": {"text":"Tandem","font":"Inter","weight":700,"tracking":-18,"height":"6u","gap":"3u","place":"right","align":"base","fill":"Lane blue"}
+}
